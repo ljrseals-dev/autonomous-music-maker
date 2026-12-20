@@ -10,10 +10,14 @@ chain, seeded from one master seed, so a seed reproduces a song exactly.
     python3 automusic.py --scale dorian --bpm 100 --analyze
 """
 import argparse
+import math
 import random
 import struct
 
 import markov
+import gm_helpers as gm
+import invisible_power as ip
+from section_clock import SectionClock
 
 PPQ = 960
 BAR = PPQ * 4
@@ -30,6 +34,23 @@ FORMS = {
     "song": [("intro", 4), ("verse", 8), ("chorus", 8), ("verse", 8),
              ("chorus", 8), ("bridge", 4), ("chorus", 8), ("outro", 4)],
 }
+ADAPTIVE_ORDER = ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus", "outro"]
+ADAPTIVE_ENERGY = {"intro": 0.15, "verse": 0.4, "chorus": 0.95, "bridge": 0.55, "outro": 0.1}
+
+
+def adaptive_form(bpm):
+    """Section lengths from SectionClock: high-energy sections come out shorter,
+    low-energy ones longer. Seconds -> bars, rounded to even bar counts."""
+    bar_s = 240.0 / bpm
+    clock = SectionClock(base_duration=8 * bar_s, min_factor=0.5, max_factor=1.5)
+    form = []
+    for kind in ADAPTIVE_ORDER:
+        clock.reset(ADAPTIVE_ENERGY[kind])
+        bars = 2 * max(1, round(clock.current_section_duration / bar_s / 2))
+        form.append((kind, bars))
+    return form
+
+
 # per-section settings: lead note density, drums on, bass on, hat pattern
 SECTION = {
     "intro":  dict(lead=0.0,  drums=False, bass=False, vel=0.7),
@@ -85,12 +106,16 @@ def write_midi(path, tracks):
 
 # ---------------------------------------------------------------- composer
 class Composer:
-    def __init__(self, seed, scale, bpm, root, form):
+    def __init__(self, seed, scale, bpm, root, form, hook=True, swing=0.0):
         self.seed, self.scale_name, self.bpm = seed, scale, bpm
+        self.swing = swing
+        self._pad = None
         self.scale = SCALES[scale]
         self.root = root
-        self.form = FORMS[form]
-        sub = lambda k: random.Random((seed * 2654435761 + k * 40503) & 0xFFFFFFFF)
+        self.form = adaptive_form(bpm) if form == "adaptive" else FORMS[form]
+        # D12 motif orbit: pitch classes relative to the root, quantised to the scale
+        self.hook = ip.generate_motif(seed, 4, self.scale)["motif"] if hook else None
+        sub = lambda k: gm.seeded_rng(seed, k)
         self.rng_h, self.rng_m, self.rng_r = sub(1), sub(2), sub(3)
         self.rng_d, self.rng_c, self.rng_x = sub(4), sub(5), sub(6)
         self.harmony = markov.diatonic_chain(self.rng_h)
@@ -139,10 +164,15 @@ class Composer:
                     chord_deg = 0
                 tones = self.chord(chord_deg)
                 self.log.append((kind, bar_no, markov.DIATONIC_STATES[chord_deg]))
-                v = cfg["vel"]
+                v = cfg["vel"] * self._dyn(kind, b, nbars, bar_no)
 
-                for p in tones:  # pads: whole-bar chord, voiced low
-                    pads.note(t0, BAR, p - 12, 58 * v + r.randint(0, 8))
+                # pads: whole-bar chord, minimal-motion voice leading (gm_helpers)
+                pcs = frozenset(p % 12 for p in tones)
+                voiced = (gm.voice_lead(self._pad, pcs, 48, 72) if self._pad
+                          else gm.voice_chord(pcs, 48))
+                self._pad = voiced
+                for p in voiced:
+                    pads.note(t0, BAR, p, 58 * v + r.randint(0, 8))
 
                 if cfg["bass"]:
                     root = self.note_of(chord_deg - 14)
@@ -160,18 +190,20 @@ class Composer:
                                       p, (92 + r.randint(0, 20)) * v)
 
                 if cfg["lead"] > 0:
-                    self._lead_bar(lead, t0, tones, cfg, phrase_end, kind, b)
+                    self._lead_bar(lead, t0, tones, cfg, phrase_end, kind, b, v)
                 if cfg["drums"]:
                     self._drums_bar(drums, t0, kind, b, nbars)
                 bar_no += 1
         return [tempo, pads, bass, lead, drums]
 
     # melody: degrees from melodic chain, durations from rhythmic chain
-    def _lead_bar(self, lead, t0, tones, cfg, phrase_end, kind, b):
+    def _lead_bar(self, lead, t0, tones, cfg, phrase_end, kind, b, v):
         r = self.rng_x
         if not hasattr(self, "_md"):
             self._md, self._dur, self._pitch = "I", 960, self.note_of(14)
         pos, first = 0, True
+        if self.hook and kind in ("chorus", "bridge") and b % 4 == 0:
+            return self._hook_bar(lead, t0, kind, v)
         # sparse lead in verses: play only on the 2nd half of each phrase
         if kind == "verse" and (b % 4) < 2:
             return
@@ -193,15 +225,44 @@ class Composer:
                 pitch = self.nearest(pitch, tones)  # strong points = chord tones
                 pitch = max(60, min(86, pitch))
             lead.note(t0 + pos + r.randint(-5, 5), d, pitch,
-                      (74 + r.randint(0, 30)) * cfg["vel"])
+                      (74 + r.randint(0, 30)) * v)
             self._pitch = pitch
             pos += d
             first = False
 
+    def _dyn(self, kind, b, nbars, bar_no):
+        """Dynamics from the golden contour: golden-angle wobble on every bar,
+        plus a normalised golden-ratio ramp for intro (build) and outro (fade).
+        Consumes no RNG, so seeds stay reproducible."""
+        g = 1.0 + 0.08 * math.sin(ip.GoldenContour.golden_angle_phase(bar_no))
+        if kind in ("intro", "outro") and nbars > 1:
+            tau = nbars / 3.0
+            ramp = min(1.0, ip.GoldenContour.normalized_interpolation(b + 1, tau)
+                       / ip.GoldenContour.normalized_interpolation(nbars, tau))
+            g *= (0.6 + 0.4 * ramp) if kind == "intro" else (1.0 - 0.5 * ramp)
+        return g
+
+    def _hook_bar(self, lead, t0, kind, v):
+        """Play the D12 motif; the bridge plays its inversion (reflection s_0)."""
+        r = self.rng_x
+        pcs = self.hook
+        if kind == "bridge":
+            pcs = [ip.D12Orbit.quantize(ip.D12Orbit.reflection(p, 0), self.scale) for p in pcs]
+        pos = 0
+        for pc, d in zip(pcs, (1440, 480, 960, 960)):
+            target = (self.root + pc) % 12
+            pitch = min((12 * o + target for o in range(4, 8)), key=lambda p: abs(p - self._pitch))
+            pitch = max(60, min(86, pitch))
+            lead.note(t0 + pos + r.randint(-5, 5), d, pitch, (92 + r.randint(0, 20)) * v)
+            self._pitch = pitch
+            pos += d
+
     def _drums_bar(self, drums, t0, kind, b, nbars):
         r = self.rng_d
+        verse_hats = gm.euclidean_rhythm(7, 16, rotate=b % 4)
         for i in range(16):
-            t = t0 + i * SIXTEENTH + r.randint(-6, 6)
+            t = (t0 + i * SIXTEENTH + r.randint(-6, 6)
+                 + gm.swing_offset(i, self.swing, SIXTEENTH))
             if i % 4 == 0:
                 drums.note(t, SIXTEENTH, 36, 112 + r.randint(0, 10))
             if i in (4, 12):
@@ -209,7 +270,7 @@ class Composer:
             if kind == "chorus":
                 if i % 2 == 0:
                     drums.note(t, SIXTEENTH, 46 if i == 14 else 42, 62 + r.randint(0, 22))
-            elif i % 4 == 0 or i % 4 == 2 and r.random() < 0.5:
+            elif verse_hats[i]:
                 drums.note(t, SIXTEENTH, 42, 55 + r.randint(0, 20))
             if b == nbars - 1 and i >= 12 and r.random() < 0.8:  # fill
                 drums.note(t, SIXTEENTH, 38, 70 + (i - 12) * 12)
@@ -219,7 +280,9 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Autonomous MIDI music maker")
     ap.add_argument("-o", "--out", default="song.mid")
     ap.add_argument("-s", "--seed", type=int)
-    ap.add_argument("--form", choices=FORMS, default="song")
+    ap.add_argument("--form", choices=[*FORMS, "adaptive"], default="song")
+    ap.add_argument("--swing", type=float, default=0.0, help="0 straight .. 1 heavy; 0.5 = triplet feel")
+    ap.add_argument("--no-hook", action="store_true", help="disable the D12 motif hook")
     ap.add_argument("--bpm", type=int)
     ap.add_argument("--scale", choices=SCALES)
     ap.add_argument("--root", type=int, help="MIDI root note (default random 48-53)")
@@ -231,7 +294,7 @@ def main(argv=None):
     scale = a.scale or pr.choice(list(SCALES))
     bpm = a.bpm or pr.choice([84, 92, 100, 110, 120])
     root = a.root if a.root is not None else pr.choice([48, 50, 52, 53])
-    c = Composer(seed, scale, bpm, root, a.form)
+    c = Composer(seed, scale, bpm, root, a.form, hook=not a.no_hook, swing=a.swing)
     tracks = c.compose()
     write_midi(a.out, tracks)
     bars = sum(n for _, n in c.form)

@@ -29,7 +29,7 @@ class MarkovTests(unittest.TestCase):
         nxt = [sum(pi[i] * c.rows[i][j] for i in range(c.n)) for j in range(c.n)]
         self.assertTrue(all(abs(a - b) < 1e-9 for a, b in zip(pi, nxt)))
         self.assertTrue(0.0 <= c.entropy() <= math.log2(c.n))
-        self.assertAlmostEqual(c["V"]["I"], 0.59, places=2)
+        self.assertAlmostEqual(c["V"]["I"], 0.5, places=6)  # (8,1,1,1,1,3,1)/16
 
     def test_degenerate_row_uniform(self):
         c = markov.MarkovChain.from_weights(("a", "b"), ((0, 0), (1, 1)))

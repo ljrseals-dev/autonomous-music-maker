@@ -1,53 +1,62 @@
 # autonomous-music-maker
 
-Pure-Python autonomous composer. Markov chains pick the harmony, melody,
-rhythm and cadences; the result is a multi-track Standard MIDI File you can
-open in SunVox, any DAW or any player. No dependencies (Python 3.9+).
+Pure-Python autonomous composer built from the Seals generative-music stack:
+**Markov** + **GM Helpers** + **Endless Engine** + the **Jim Hill / Goldfish
+SoftMod** modules. Writes multi-track Standard MIDI Files that SunVox, any DAW
+or any player can open. No dependencies (Python 3.9+).
 
 ```
 python3 automusic.py                         # random 52-bar song -> song.mid
-python3 automusic.py -s 42 --form short      # reproducible 12-bar sketch
-python3 automusic.py --scale dorian --bpm 100 --chords --analyze
+python3 automusic.py -s 42 --form adaptive   # section lengths from SectionClock
+python3 automusic.py --scale dorian --swing 0.5 --chords --analyze
+python3 example_song.py out.mid              # Endless Engine five-track song
 python3 -m unittest discover -s tests
 ```
 
-Flags: `-o` output, `-s` seed, `--form short|song`, `--bpm`,
-`--scale major|minor|dorian|mixolydian`, `--root` (MIDI note),
-`--chords` (print chord chart), `--analyze` (entropy of each chain).
+Flags: `-o`, `-s` seed, `--form short|song|adaptive`, `--bpm`,
+`--scale major|minor|dorian|mixolydian`, `--root`, `--swing 0..1`,
+`--no-hook`, `--chords`, `--analyze`.
 
-## How it works
+## What is where
 
-| Layer | Chain | Notes |
-|-------|-------|-------|
-| Harmony | `diatonic_chain` | one chord per bar; V resolves to I with p=0.59 |
-| Phrase ends | `cadence_chooser(section)` | verse -> V/iii, chorus -> I, bridge -> ii/iii/IV unresolved, outro -> I |
-| Melody | `melodic_chain` | degrees; octave chosen nearest the last note for stepwise contour; bar starts and phrase ends snap to chord tones |
-| Rhythm | `rhythmic_chain` | durations in ticks (960 PPQ) fill each bar |
+| File | Origin | Role |
+|------|--------|------|
+| `automusic.py` | new | the composer; ties everything below together |
+| `markov.py` | Markov repo | chains: diatonic harmony, melodic, rhythmic, cadence choosers |
+| `gm_helpers.py` | GM Helpers repo | `voice_lead` (pads), `euclidean_rhythm` (verse hats), `swing_offset`, `seeded_rng` |
+| `invisible_power.py` | Jim Hill | `D12Orbit` motif hook (bridge = D12 reflection), `GoldenContour` dynamics |
+| `section_clock.py` | Jim Hill | `--form adaptive` section lengths |
+| `endless_engine.py`, `example_song.py` | Endless Engine repo | infinite engine + five-track arranger, runnable on its own |
+| `contrib/jim-hill-softmod/` | Jim Hill | the complete upload, untouched (incl. `audio_renderer.py`, `validate_goldfish.py`, image) |
+| `docs/` | all three repos | READMEs and Technical Manuals |
 
-Form `song`: intro 4, verse 8, chorus 8, verse 8, chorus 8, bridge 4, chorus 8,
-outro 4. Tracks: tempo, pads, bass, lead, GM drums (channel 10). Every
-component has its own RNG derived from the master seed, so a seed reproduces
-the exact file.
+## How automusic.py composes
 
-## markov.py
+Harmony is a Markov walk with a cadence chooser at phrase ends (verse leans V,
+chorus resolves I, bridge stays open, outro ends I). Melody degrees and note
+lengths come from the melodic and rhythmic chains, snapping to chord tones on
+strong beats. Pads are voice-led with minimal motion. Chorus phrases open with
+a D12 orbit hook; the bridge plays its inversion. Golden-angle contour shapes
+dynamics, with a golden-ratio build in the intro and fade in the outro. Every
+component draws from its own RNG derived from the master seed, so a seed
+reproduces the exact file.
 
-Independent implementation of the API described in the
-[ljrseals-dev/markov-music](https://github.com/ljrseals-dev/markov-music)
-README: `WeightedChooser`, `MarkovChain` (builders, stationary distribution,
-entropy rate, expected return time, JSON save/load incl. tuple states),
-`HigherOrderMarkov`, and the four presets. One `rng.random()` draw per step.
-Written from the README, not from that repo's source, so swap in the original
-file if you prefer; the generator only uses the documented API.
+## Notes on the supplied sources
 
-## Status / not yet included
-
-This repo was assembled when only `markov-music` could be read. The other
-repos you listed (gm-helpers, endless-engine, R-B-Neo-Soul-Markov-Generator,
-midi-markov, Markov) were not read, so nothing here is taken from them. Natural
-next steps once they are available: learn transition tables from MIDI with
-`midi-markov`, add the R&B/neo-soul chord vocabulary, use `gm-helpers` for
-instrument maps, and drive the Endless Engine arranger.
+* The uploaded `.py` files for Markov, Endless Engine, GM Helpers and the song
+  example were Markdown exports with the code inside fenced blocks. The code
+  blocks were extracted verbatim; the prose lives in `docs/`.
+* `example_song.py` has one change: the engine names sections Hook, Peak,
+  Build, Release and Reprise, but the arranger only recognised "chorus", so the
+  arp track was always empty and Hook/Peak bars got the fallback drum pattern.
+  A small `_canon()` alias table maps those names to chorus/prechorus/bridge.
+* The Markov README quotes V->I = 0.59, but the shipped `DIATONIC_WEIGHTS`
+  row for V is `(8,1,1,1,1,3,1)`, i.e. 0.5. The matrix is what runs.
+* `contrib/jim-hill-softmod/audio_renderer.py` and `validate_goldfish.py` need
+  `pendulum.py` and `arrangement.py` (the 56 genres), which were not in the
+  upload, so they cannot run yet.
+* Still not read: R-B-Neo-Soul-Markov-Generator and midi-markov.
 
 SunVox: File -> Import MIDI. Windows CE: generate on a PC, play on the device.
 
-License: MIT.
+License: MIT (Lewis James Seals Jr).
