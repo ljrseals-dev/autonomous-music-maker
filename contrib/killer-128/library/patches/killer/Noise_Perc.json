@@ -1,0 +1,84 @@
+{
+  "id": "963d9116-2e9e-490a-a7d9-483db4b5b7b3",
+  "name": "Noise Perc",
+  "source": {
+    "engine": "killer_synth",
+    "engine_version": "0.3.0-polyblep",
+    "tier": "E",
+    "original_format": "native",
+    "original_path": "killer_presets.py::Noise Perc"
+  },
+  "panel": {
+    "Osc1 Level": 0.0,
+    "Noise Level": 0.9,
+    "Filter Cutoff": 3000,
+    "Filter Mode": "bp",
+    "Filter Resonance": 0.5,
+    "Env Attack": 0.002,
+    "Env Decay": 0.1,
+    "Env Sustain": 0.0,
+    "Env Release": 0.1
+  },
+  "matrix": [],
+  "normalized": {
+    "cutoff_hz": 3000.0,
+    "resonance_0_1": 0.5,
+    "attack_sec": 0.002,
+    "decay_sec": 0.1,
+    "sustain_0_1": 0.0,
+    "release_sec": 0.1,
+    "env_amount_0_1": 0.0,
+    "osc_waves": [
+      "noise"
+    ],
+    "osc_levels": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "osc_detune_semitones": [
+      0.0
+    ],
+    "noise_level_0_1": 0.9,
+    "lfo_rate_hz": 5.0,
+    "lfo_wave": "sine",
+    "mod_wheel_0_1": 0.0,
+    "reverb_0_1": 0.0,
+    "drift_0_1": 0.0,
+    "killer_mode_0_1": 0.0,
+    "filter_mode": "bp",
+    "modulation_sources": [],
+    "modulation_targets": []
+  },
+  "semantic": {
+    "character": "perc",
+    "envelope": "percussive",
+    "wave": "noise",
+    "era": "analog",
+    "tags": [],
+    "rule_trace": "cutoff=3000.0 res=0.5 attack=0.002 drone_before_ambient=1 -> perc/percussive/noise/analog"
+  },
+  "embedding": null,
+  "audio": null,
+  "prompts": {
+    "suno": {
+      "title": "Glass Vessel #09",
+      "style": "industrial, minimal techno, classic synth, aggressive, punchy, hissing, breathy, with live-feel drums, 128 BPM, tape-saturated, glued",
+      "description": "analog perc, percussive envelope, noise wave",
+      "seed": 0
+    },
+    "udio": {
+      "title": "Burning Beacon #08 (Udio mix)",
+      "style": "A classic synth industrial piece featuring a hissing perc, with a percussive feel. Around 113 BPM. Punchy, with the noise character preserved throughout.",
+      "description": "analog perc, percussive envelope, noise wave",
+      "seed": 0
+    }
+  },
+  "provenance": {
+    "created_by": "human",
+    "created_at": "2026-10-05T21:50:38.646849+00:00",
+    "derived_from": null,
+    "license": "CC0",
+    "notes": "Tier E archetype"
+  }
+}

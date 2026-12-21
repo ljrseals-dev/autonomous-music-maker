@@ -1,0 +1,602 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://killer-128.local/schema/unified_preset.schema.json",
+  "title": "UnifiedPreset",
+  "description": "The single contract every patch in the 128-synth environment serializes to. Read by humans, agents, the classifier, the embedder, and the prompt generator. The `panel` block is engine-opaque; everything else is engine-agnostic.",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "source",
+    "panel",
+    "normalized",
+    "semantic",
+    "provenance"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "format": "uuid",
+      "description": "Stable identifier. UUIDv4. Never reused across the library."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "Human-readable preset name. Need not be unique."
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "engine",
+        "engine_version",
+        "tier",
+        "original_format"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "engine": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Short engine identifier, e.g. 'killer_synth', 'surge_xt', 'sq8l', 'hg_fortune_alien_space_weaver'."
+        },
+        "engine_version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Version string of the engine at the time this preset was captured."
+        },
+        "tier": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "description": "Tier A: modern open-source VST3/CLAP. B: free vintage VST2 emulations. C: HG Fortune archive. D: Kevin Brown SynthMaker archive. E: Killer Synth. F: reserved."
+        },
+        "original_format": {
+          "type": "string",
+          "enum": [
+            "native",
+            "fxp",
+            "syx",
+            "vstpreset",
+            "vcv",
+            "cartridge",
+            "savihost",
+            "unknown"
+          ],
+          "description": "Format the preset was in before conversion to UnifiedPreset."
+        },
+        "original_path": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Relative or absolute path to the source file, or a stable identifier if the source is code."
+        }
+      }
+    },
+    "panel": {
+      "type": "object",
+      "description": "Engine-specific parameter block. Opaque to every consumer except the adapter for `source.engine`. Keys are engine-native parameter names. Values are any JSON scalar.",
+      "additionalProperties": true
+    },
+    "matrix": {
+      "type": "array",
+      "description": "Patch-bay connections, only meaningful for engines that expose one. Each entry is [source, destination, depth]. Depth is 0.0-1.0 unless the engine specifies otherwise.",
+      "items": {
+        "type": "array",
+        "minItems": 3,
+        "maxItems": 3,
+        "prefixItems": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          }
+        ]
+      },
+      "default": []
+    },
+    "normalized": {
+      "type": "object",
+      "description": "Engine-agnostic parameter block. This is the ONLY block Layer 4 (semantic), Layer 5 (prompt), and Layer 6 (feedback) are allowed to read. Units are in key names. Omit a field rather than zero it if the engine cannot express it.",
+      "additionalProperties": false,
+      "properties": {
+        "cutoff_hz": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 200000.0
+        },
+        "resonance_0_1": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "attack_sec": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 60.0
+        },
+        "decay_sec": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 60.0
+        },
+        "sustain_0_1": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "release_sec": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 60.0
+        },
+        "env_amount_0_1": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 16.0
+        },
+        "osc_waves": {
+          "type": "array",
+          "description": "Dominant waveform per oscillator, in slot order. Slots with level 0 are omitted.",
+          "items": {
+            "$ref": "#/$defs/wave_enum"
+          }
+        },
+        "osc_levels": {
+          "type": "array",
+          "description": "Level per oscillator slot, 0.0-1.0. Empty slots are 0.0.",
+          "items": {
+            "type": "number",
+            "minimum": 0.0,
+            "maximum": 1.0
+          }
+        },
+        "osc_detune_semitones": {
+          "type": "array",
+          "description": "Detune in semitones per oscillator relative to the root pitch.",
+          "items": {
+            "type": "number",
+            "minimum": -48.0,
+            "maximum": 48.0
+          }
+        },
+        "noise_level_0_1": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "noise_color": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "white",
+            "pink",
+            "red",
+            "blue",
+            "violet",
+            null
+          ]
+        },
+        "lfo_rate_hz": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 2000.0
+        },
+        "lfo_wave": {
+          "oneOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "enum": [
+                "sine",
+                "tri",
+                "saw",
+                "square",
+                "S&H",
+                "random"
+              ]
+            }
+          ]
+        },
+        "mod_wheel_0_1": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "pitch_bend_semitones": {
+          "type": "number",
+          "minimum": -48.0,
+          "maximum": 48.0
+        },
+        "reverb_0_1": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "delay_0_1": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "chorus_0_1": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "distortion_0_1": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "drift_0_1": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "killer_mode_0_1": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "analog_imperfection_0_1": {
+          "type": "number",
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "filter_mode": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "lp",
+            "bp",
+            "hp",
+            "notch",
+            "peak",
+            "allpass",
+            null
+          ]
+        },
+        "modulation_sources": {
+          "type": "array",
+          "description": "Distinct sources appearing in the matrix. Empty if no matrix.",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "modulation_targets": {
+          "type": "array",
+          "description": "Distinct destinations appearing in the matrix. Empty if no matrix.",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "semantic": {
+      "type": "object",
+      "description": "Categorical labels and tags. Produced by the rule-based classifier in Phase 1, or the learned mapping in Phase 5, or both. `rule_trace` is optional but recommended so agents can satisfy AI-parseability requirement #8.",
+      "required": [
+        "character",
+        "envelope",
+        "wave",
+        "era"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "character": {
+          "type": "string",
+          "description": "Primary sonic role. Must match the union of classes the adapter classifier can emit and the classes the vocabulary banks define.",
+          "enum": [
+            "bass",
+            "lead",
+            "pad",
+            "pluck",
+            "keys",
+            "arp",
+            "drone",
+            "ambient",
+            "brass",
+            "strings",
+            "organ",
+            "bell",
+            "perc",
+            "percussion",
+            "fx",
+            "noise",
+            "acid",
+            "glitch",
+            "theremin",
+            "formant",
+            "sub",
+            "hoover",
+            "vocal",
+            "stab",
+            "riser",
+            "impact",
+            "unknown"
+          ]
+        },
+        "envelope": {
+          "type": "string",
+          "description": "Envelope shape class, independent of character.",
+          "enum": [
+            "padded",
+            "percussive",
+            "plucky",
+            "droning",
+            "stabbing",
+            "sustained",
+            "evolving",
+            "gated",
+            "swelling",
+            "unknown"
+          ]
+        },
+        "wave": {
+          "type": "string",
+          "description": "Dominant waveform. Uses the same enum as normalized.osc_waves.",
+          "$ref": "#/$defs/wave_enum"
+        },
+        "era": {
+          "type": "string",
+          "description": "Production-era flavor, used to steer the prompt generator's era tag pool.",
+          "enum": [
+            "analog",
+            "lo-fi analog",
+            "acid analog",
+            "digital",
+            "FM digital",
+            "wavetable",
+            "modern",
+            "vintage",
+            "80s digital",
+            "70s modular",
+            "cinematic"
+          ]
+        },
+        "tags": {
+          "type": "array",
+          "description": "Free-form tags. Populated by the classifier with a small seed set, expanded by the prompt generator.",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "default": []
+        },
+        "rule_trace": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Human-readable trace of the rule that fired. Enables AI-parseability requirement #8."
+        }
+      }
+    },
+    "embedding": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "model",
+            "vector",
+            "dim"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "model": {
+              "type": "string",
+              "description": "Identifier of the encoder that produced the vector, e.g. 'clap-2023', 'rave-v2'."
+            },
+            "vector": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 1
+            },
+            "dim": {
+              "type": "integer",
+              "minimum": 1,
+              "description": "Length of `vector`. Redundant on purpose so agents can validate without loading the vector."
+            }
+          }
+        }
+      ]
+    },
+    "audio": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "reference_wav",
+            "sample_rate"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "reference_wav": {
+              "type": "string",
+              "description": "Path to the canonical rendered WAV, relative to the library root."
+            },
+            "reference_notes": {
+              "type": "array",
+              "description": "The note sequence used to produce the reference WAV. Each entry is [midi, start_sec, dur_sec].",
+              "items": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 3,
+                "prefixItems": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 127
+                  },
+                  {
+                    "type": "number",
+                    "minimum": 0.0
+                  },
+                  {
+                    "type": "number",
+                    "minimum": 0.0
+                  }
+                ]
+              }
+            },
+            "duration_sec": {
+              "type": "number",
+              "minimum": 0.0
+            },
+            "sample_rate": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "peak_db": {
+              "type": "number",
+              "maximum": 0.0
+            }
+          }
+        }
+      ]
+    },
+    "prompts": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "title",
+              "style"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "style": {
+                "type": "string",
+                "minLength": 1
+              },
+              "description": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "lyrics": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "seed": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              }
+            }
+          },
+          "description": "Map from service name ('suno', 'udio', ...) to its prompt. Null until Phase 5."
+        }
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "created_by",
+        "created_at",
+        "license"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "created_by": {
+          "type": "string",
+          "enum": [
+            "human",
+            "rule_classifier",
+            "learned_mapping",
+            "imported",
+            "generated",
+            "unknown"
+          ]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "derived_from": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "UUID of the preset this one was derived from, if any."
+        },
+        "license": {
+          "type": "string",
+          "description": "SPDX identifier or 'unknown'."
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "wave_enum": {
+      "type": "string",
+      "description": "Canonical waveform identifiers. Engines map their native names into this set.",
+      "enum": [
+        "sine",
+        "tri",
+        "saw",
+        "square",
+        "pulse",
+        "noise",
+        "wavetable",
+        "fm",
+        "pm",
+        "additive",
+        "sample",
+        "other",
+        "unknown"
+      ]
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "1d75dd1d-9503-4e48-90bc-0877e0c4c447",
+  "name": "Novelty Lead",
+  "source": {
+    "engine": "killer_synth",
+    "engine_version": "0.3.0-polyblep",
+    "tier": "E",
+    "original_format": "native",
+    "original_path": "killer_presets.py::Novelty Lead"
+  },
+  "panel": {
+    "Osc1 Wave": "sine",
+    "LFO Rate": 6.0,
+    "Mod Wheel": 0.6,
+    "Filter Cutoff": 5000,
+    "Env Attack": 0.05,
+    "Env Release": 0.4
+  },
+  "matrix": [],
+  "normalized": {
+    "cutoff_hz": 5000.0,
+    "resonance_0_1": 0.2,
+    "attack_sec": 0.05,
+    "decay_sec": 0.2,
+    "sustain_0_1": 0.7,
+    "release_sec": 0.4,
+    "env_amount_0_1": 0.0,
+    "osc_waves": [
+      "sine"
+    ],
+    "osc_levels": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "osc_detune_semitones": [
+      0.0
+    ],
+    "noise_level_0_1": 0.0,
+    "lfo_rate_hz": 6.0,
+    "lfo_wave": "sine",
+    "mod_wheel_0_1": 0.6,
+    "reverb_0_1": 0.0,
+    "drift_0_1": 0.0,
+    "killer_mode_0_1": 0.0,
+    "filter_mode": "lp",
+    "modulation_sources": [],
+    "modulation_targets": []
+  },
+  "semantic": {
+    "character": "theremin",
+    "envelope": "sustained",
+    "wave": "sine",
+    "era": "analog",
+    "tags": [],
+    "rule_trace": "cutoff=5000.0 res=0.2 attack=0.05 drone_before_ambient=1 -> theremin/sustained/sine/analog"
+  },
+  "embedding": null,
+  "audio": null,
+  "prompts": {
+    "suno": {
+      "title": "Glass Circuit #60",
+      "style": "sci-fi soundtrack, psychedelic, classic synth, singing, glowing, pure, soft, with 909 drums, 74 BPM, big and ambient, roomy",
+      "description": "analog theremin, sustained envelope, sine wave",
+      "seed": 0
+    },
+    "udio": {
+      "title": "Iron Circuit #53 (Udio mix)",
+      "style": "A 1980s retro-futurism piece featuring a round theremin, with a sustained feel. Around 71 BPM. Warm, with the sine character preserved throughout.",
+      "description": "analog theremin, sustained envelope, sine wave",
+      "seed": 0
+    }
+  },
+  "provenance": {
+    "created_by": "human",
+    "created_at": "2026-10-05T21:50:38.451658+00:00",
+    "derived_from": null,
+    "license": "CC0",
+    "notes": "Tier E archetype"
+  }
+}

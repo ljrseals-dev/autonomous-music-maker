@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://killer-128.local/schema/param_spec.schema.json",
+  "title": "ParamSpec",
+  "description": "Describes one parameter an engine exposes. Returned by SynthAdapter.enumerate_parameters(). Used to build normalization maps and to validate that a preset's panel values are legal for its engine.",
+  "type": "object",
+  "required": ["name", "type"],
+  "additionalProperties": false,
+
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Engine-native parameter name, e.g. 'Osc1 Wave', 'Filter Cutoff', 'Env Attack'."
+    },
+
+    "type": {
+      "type": "string",
+      "enum": ["float", "int", "enum", "bool", "pins", "string"],
+      "description": "Value domain. 'pins' is reserved for matrix-style parameters whose value is a connection list."
+    },
+
+    "unit": {
+      "type": ["string", "null"],
+      "enum": [
+        "hz", "khz", "sec", "ms", "0_1", "0_127",
+        "semitones", "cents", "db", "percent",
+        "bpm", "steps", "index", null
+      ],
+      "description": "Unit of the value. Null for unitless (e.g. enums, booleans)."
+    },
+
+    "min": {
+      "type": ["number", "null"],
+      "description": "Minimum legal value for numeric types. Null for non-numeric."
+    },
+
+    "max": {
+      "type": ["number", "null"],
+      "description": "Maximum legal value for numeric types. Null for non-numeric."
+    },
+
+    "default": {
+      "description": "Engine default value. Any JSON scalar, or an array for 'pins'.",
+      "oneOf": [
+        { "type": "null" },
+        { "type": "boolean" },
+        { "type": "number" },
+        { "type": "string" },
+        {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "prefixItems": [
+              { "type": "string" },
+              { "type": "string" },
+              { "type": "number" }
+            ]
+          }
+        }
+      ]
+    },
+
+    "enum_values": {
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      ],
+      "description": "Legal values for type='enum'. Null for other types."
+    },
+
+    "normalized_key": {
+      "type": ["string", "null"],
+      "description": "If this parameter maps into UnifiedPreset.normalized, the key it maps to (e.g. 'cutoff_hz', 'osc_levels[0]'). Null if the parameter is panel-only.",
+      "examples": [
+        "cutoff_hz",
+        "resonance_0_1",
+        "attack_sec",
+        "decay_sec",
+        "sustain_0_1",
+        "release_sec",
+        "osc_levels[0]",
+        "osc_levels[1]",
+        "osc_waves[0]",
+        "noise_level_0_1",
+        "lfo_rate_hz",
+        "lfo_wave",
+        "mod_wheel_0_1",
+        "reverb_0_1",
+        "drift_0_1",
+        "killer_mode_0_1",
+        "filter_mode"
+      ]
+    },
+
+    "description": {
+      "type": ["string", "null"],
+      "description": "Optional human-readable description of what this parameter does."
+    }
+  },
+
+  "allOf": [
+    {
+      "if":   { "properties": { "type": { "const": "enum" } }, "required": ["type"] },
+      "then": { "required": ["enum_values"], "properties": { "enum_values": { "type": "array", "minItems": 1 } } }
+    },
+    {
+      "if":   { "properties": { "type": { "enum": ["float", "int"] } }, "required": ["type"] },
+      "then": { "required": ["min", "max"] }
+    },
+    {
+      "if":   { "properties": { "type": { "const": "pins" } }, "required": ["type"] },
+      "then": { "properties": { "default": { "type": "array" } } }
+    }
+  ]
+}

@@ -74,6 +74,8 @@ def vlq(n):
 class Track:
     def __init__(self, name, channel, program=None):
         self.ch = channel
+        self.name = name
+        self.notes = []  # (tick, dur_ticks, pitch, vel) for audio rendering
         self.events = [(0, 0, b"\xff\x03" + vlq(len(name)) + name.encode())]
         if program is not None:
             self.events.append((0, 1, bytes([0xC0 | channel, program])))
@@ -86,6 +88,7 @@ class Track:
         vel = max(1, min(127, int(vel)))
         tick = max(0, int(tick))
         dur = max(10, int(dur))
+        self.notes.append((tick, dur, pitch, vel))
         self.events.append((tick, 3, bytes([0x90 | self.ch, pitch, vel])))
         self.events.append((tick + dur - 8, 2, bytes([0x80 | self.ch, pitch, 0])))
 
@@ -282,6 +285,9 @@ def main(argv=None):
     ap.add_argument("-s", "--seed", type=int)
     ap.add_argument("--form", choices=[*FORMS, "adaptive"], default="song")
     ap.add_argument("--swing", type=float, default=0.0, help="0 straight .. 1 heavy; 0.5 = triplet feel")
+    ap.add_argument("--render", action="store_true", help="also render a WAV with the Killer synth")
+    ap.add_argument("--prompt", nargs="?", const="Drift Pad", metavar="PRESET",
+                    help="also write a Suno/Udio prompt (.prompt.json/.txt) from a Killer preset")
     ap.add_argument("--no-hook", action="store_true", help="disable the D12 motif hook")
     ap.add_argument("--bpm", type=int)
     ap.add_argument("--scale", choices=SCALES)
@@ -297,9 +303,18 @@ def main(argv=None):
     c = Composer(seed, scale, bpm, root, a.form, hook=not a.no_hook, swing=a.swing)
     tracks = c.compose()
     write_midi(a.out, tracks)
+    base = a.out[:-4] if a.out.lower().endswith(".mid") else a.out
     bars = sum(n for _, n in c.form)
     print(f"seed={seed} scale={scale} bpm={bpm} root={root} form={a.form} "
           f"bars={bars} -> {a.out}")
+    if a.render or a.prompt:
+        import killer_render
+        if a.render:
+            print("rendered", killer_render.write_wav(base + ".wav", tracks, bpm, seed))
+        if a.prompt:
+            pr = killer_render.song_prompt(c, a.prompt)
+            print("prompt  ", killer_render.write_prompt(base, pr))
+            print("style:", pr["style"])
     if a.chords:
         for kind, bar, ch in c.log:
             print(f"{bar:3d} {kind:7s} {ch}")

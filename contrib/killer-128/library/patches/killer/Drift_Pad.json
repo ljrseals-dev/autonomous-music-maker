@@ -1,0 +1,96 @@
+{
+  "id": "5bb95bcc-cbc8-4a7a-a7a0-590feb608c43",
+  "name": "Drift Pad",
+  "source": {
+    "engine": "killer_synth",
+    "engine_version": "0.3.0-polyblep",
+    "tier": "E",
+    "original_format": "native",
+    "original_path": "killer_presets.py::Drift Pad"
+  },
+  "panel": {
+    "Osc1 Wave": "saw",
+    "Osc2 Wave": "saw",
+    "Osc2 Level": 0.8,
+    "Osc2 Detune": 0.12,
+    "Filter Cutoff": 2400,
+    "Env Attack": 1.2,
+    "Env Release": 2.0,
+    "Env Sustain": 0.8,
+    "Reverb Amount": 0.5,
+    "Osc Drift": 0.02
+  },
+  "matrix": [
+    [
+      "LFO",
+      "FILTER_FREQ",
+      0.2
+    ]
+  ],
+  "normalized": {
+    "cutoff_hz": 2400.0,
+    "resonance_0_1": 0.2,
+    "attack_sec": 1.2,
+    "decay_sec": 0.2,
+    "sustain_0_1": 0.8,
+    "release_sec": 2.0,
+    "env_amount_0_1": 0.0,
+    "osc_waves": [
+      "saw",
+      "saw"
+    ],
+    "osc_levels": [
+      1.0,
+      0.8,
+      0.0
+    ],
+    "osc_detune_semitones": [
+      0.12
+    ],
+    "noise_level_0_1": 0.0,
+    "lfo_rate_hz": 5.0,
+    "lfo_wave": "sine",
+    "mod_wheel_0_1": 0.0,
+    "reverb_0_1": 0.5,
+    "drift_0_1": 0.02,
+    "killer_mode_0_1": 0.0,
+    "filter_mode": "lp",
+    "modulation_sources": [
+      "LFO"
+    ],
+    "modulation_targets": [
+      "FILTER_FREQ"
+    ]
+  },
+  "semantic": {
+    "character": "pad",
+    "envelope": "padded",
+    "wave": "saw",
+    "era": "lo-fi analog",
+    "tags": [],
+    "rule_trace": "cutoff=2400.0 res=0.2 attack=1.2 drone_before_ambient=1 -> pad/padded/saw/lo-fi analog"
+  },
+  "embedding": null,
+  "audio": null,
+  "prompts": {
+    "suno": {
+      "title": "Crimson Lantern #78",
+      "style": "ambient, cinematic, 1970s, floating, hazy, buzzing, rich, with sparse percussion, 100 BPM, lo-fi grit, heavily processed, cavernous reverb",
+      "description": "lo-fi analog pad, padded envelope, saw wave",
+      "seed": 0
+    },
+    "udio": {
+      "title": "Silver Beacon #32 (Udio mix)",
+      "style": "A worn tape dream pop piece featuring a rich pad, with a padded feel. Around 87 BPM. Ethereal, with the saw character preserved throughout.",
+      "description": "lo-fi analog pad, padded envelope, saw wave",
+      "seed": 0
+    }
+  },
+  "provenance": {
+    "created_by": "human",
+    "created_at": "2026-10-05T21:50:38.099743+00:00",
+    "derived_from": null,
+    "license": "CC0",
+    "notes": "Tier E archetype"
+  }
+}

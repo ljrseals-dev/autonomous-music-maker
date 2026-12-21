@@ -1,0 +1,93 @@
+{
+  "id": "282b8c4d-5bb3-4408-ad02-2eb2f99f3fe9",
+  "name": "Glitch",
+  "source": {
+    "engine": "killer_synth",
+    "engine_version": "0.3.0-polyblep",
+    "tier": "E",
+    "original_format": "native",
+    "original_path": "killer_presets.py::Glitch"
+  },
+  "panel": {
+    "Osc1 Wave": "square",
+    "LFO Wave": "S&H",
+    "LFO Rate": 18.0,
+    "Filter Cutoff": 1500,
+    "Filter Resonance": 0.6,
+    "Env Attack": 0.005,
+    "Env Release": 0.15,
+    "Killer Mode": 1.0
+  },
+  "matrix": [
+    [
+      "LFO",
+      "FILTER_FREQ",
+      0.9
+    ]
+  ],
+  "normalized": {
+    "cutoff_hz": 1500.0,
+    "resonance_0_1": 0.6,
+    "attack_sec": 0.005,
+    "decay_sec": 0.2,
+    "sustain_0_1": 0.7,
+    "release_sec": 0.15,
+    "env_amount_0_1": 0.0,
+    "osc_waves": [
+      "square"
+    ],
+    "osc_levels": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "osc_detune_semitones": [
+      0.0
+    ],
+    "noise_level_0_1": 0.0,
+    "lfo_rate_hz": 18.0,
+    "lfo_wave": "S&H",
+    "mod_wheel_0_1": 0.0,
+    "reverb_0_1": 0.0,
+    "drift_0_1": 0.0,
+    "killer_mode_0_1": 1.0,
+    "filter_mode": "lp",
+    "modulation_sources": [
+      "LFO"
+    ],
+    "modulation_targets": [
+      "FILTER_FREQ"
+    ]
+  },
+  "semantic": {
+    "character": "glitch",
+    "envelope": "stabbing",
+    "wave": "square",
+    "era": "lo-fi analog",
+    "tags": [],
+    "rule_trace": "cutoff=1500.0 res=0.6 attack=0.005 drone_before_ambient=1 -> glitch/stabbing/square/lo-fi analog"
+  },
+  "embedding": null,
+  "audio": null,
+  "prompts": {
+    "suno": {
+      "title": "Burning Lantern #65",
+      "style": "IDM, clicks and cuts, vintage hardware, bold, urgent, nasal, hollow, with live-feel drums, 111 BPM, dry and close, tape-saturated, raw analog imperfection",
+      "description": "lo-fi analog glitch, stabbing envelope, square wave",
+      "seed": 0
+    },
+    "udio": {
+      "title": "Molten Key #80 (Udio mix)",
+      "style": "A vintage hardware clicks and cuts piece featuring a hollow glitch, with a stabbing feel. Around 130 BPM. Driving, with the square character preserved throughout.",
+      "description": "lo-fi analog glitch, stabbing envelope, square wave",
+      "seed": 0
+    }
+  },
+  "provenance": {
+    "created_by": "human",
+    "created_at": "2026-10-05T21:50:39.377990+00:00",
+    "derived_from": null,
+    "license": "CC0",
+    "notes": "Tier E archetype"
+  }
+}
