@@ -15,6 +15,7 @@ import random
 import struct
 
 import markov
+import styles
 import gm_helpers as gm
 import invisible_power as ip
 from section_clock import SectionClock
@@ -109,9 +110,11 @@ def write_midi(path, tracks):
 
 # ---------------------------------------------------------------- composer
 class Composer:
-    def __init__(self, seed, scale, bpm, root, form, hook=True, swing=0.0):
+    def __init__(self, seed, scale, bpm, root, form, hook=True, swing=0.0,
+                 drums="four", lead_scale=1.0):
         self.seed, self.scale_name, self.bpm = seed, scale, bpm
         self.swing = swing
+        self.drum_style, self.lead_scale = drums, lead_scale
         self._pad = None
         self.scale = SCALES[scale]
         self.root = root
@@ -151,7 +154,8 @@ class Composer:
         chord_deg = 0
         bar_no = 0
         for kind, nbars in self.form:
-            cfg = SECTION[kind]
+            cfg = dict(SECTION[kind])
+            cfg["lead"] *= self.lead_scale
             cad = markov.cadence_chooser(kind, self.rng_c)
             for b in range(nbars):
                 t0 = bar_no * BAR
@@ -260,8 +264,32 @@ class Composer:
             self._pitch = pitch
             pos += d
 
+    def _alt_drums(self, drums, t0, kind, b, nbars):
+        """boombap: swung kick/snare/8th hats. sparse: kick on 1 and a soft hat pulse."""
+        r = self.rng_d
+        for i in range(16):
+            t = (t0 + i * SIXTEENTH + r.randint(-8, 8)
+                 + gm.swing_offset(i, self.swing, SIXTEENTH))
+            if self.drum_style == "boombap":
+                if i == 0 or (i in (6, 10) and r.random() < 0.7):
+                    drums.note(t, SIXTEENTH, 36, 108 + r.randint(0, 14))
+                if i in (4, 12):
+                    drums.note(t, SIXTEENTH, 38, 96 + r.randint(0, 14))
+                if i % 2 == 0:
+                    drums.note(t, SIXTEENTH, 46 if (i == 14 and kind == "chorus") else 42,
+                               (68 if kind == "chorus" else 52) + r.randint(0, 18))
+                if b == nbars - 1 and i >= 14:
+                    drums.note(t, SIXTEENTH, 38, 70 + r.randint(0, 20))
+            else:  # sparse
+                if i == 0:
+                    drums.note(t, SIXTEENTH, 36, 90 + r.randint(0, 10))
+                if i % 4 == 2:
+                    drums.note(t, SIXTEENTH, 42, 40 + r.randint(0, 12))
+
     def _drums_bar(self, drums, t0, kind, b, nbars):
         r = self.rng_d
+        if self.drum_style != "four":
+            return self._alt_drums(drums, t0, kind, b, nbars)
         verse_hats = gm.euclidean_rhythm(7, 16, rotate=b % 4)
         for i in range(16):
             t = (t0 + i * SIXTEENTH + r.randint(-6, 6)
@@ -284,10 +312,11 @@ def main(argv=None):
     ap.add_argument("-o", "--out", default="song.mid")
     ap.add_argument("-s", "--seed", type=int)
     ap.add_argument("--form", choices=[*FORMS, "adaptive"], default="song")
-    ap.add_argument("--swing", type=float, default=0.0, help="0 straight .. 1 heavy; 0.5 = triplet feel")
+    ap.add_argument("--swing", type=float, default=None, help="0 straight .. 1 heavy; 0.5 = triplet feel")
     ap.add_argument("--render", action="store_true", help="also render a WAV with the Killer synth")
     ap.add_argument("--prompt", nargs="?", const="Drift Pad", metavar="PRESET",
                     help="also write a Suno/Udio prompt (.prompt.json/.txt) from a Killer preset")
+    ap.add_argument("--style", help='Suno-style tags, e.g. "drone ambient, cinematic, hip hop, hazy"')
     ap.add_argument("--no-hook", action="store_true", help="disable the D12 motif hook")
     ap.add_argument("--bpm", type=int)
     ap.add_argument("--scale", choices=SCALES)
@@ -297,10 +326,13 @@ def main(argv=None):
     a = ap.parse_args(argv)
     seed = a.seed if a.seed is not None else random.randrange(10**6)
     pr = random.Random(seed)
-    scale = a.scale or pr.choice(list(SCALES))
-    bpm = a.bpm or pr.choice([84, 92, 100, 110, 120])
+    sp = styles.parse_style(a.style) if a.style else {}
+    scale = a.scale or sp.get("scale") or pr.choice(list(SCALES))
+    bpm = a.bpm or sp.get("bpm") or pr.choice([84, 92, 100, 110, 120])
+    swing = a.swing if a.swing is not None else sp.get("swing", 0.0)
     root = a.root if a.root is not None else pr.choice([48, 50, 52, 53])
-    c = Composer(seed, scale, bpm, root, a.form, hook=not a.no_hook, swing=a.swing)
+    c = Composer(seed, scale, bpm, root, a.form, hook=not a.no_hook, swing=swing,
+                 drums=sp.get("drums", "four"), lead_scale=sp.get("lead_scale", 1.0))
     tracks = c.compose()
     write_midi(a.out, tracks)
     base = a.out[:-4] if a.out.lower().endswith(".mid") else a.out
@@ -312,7 +344,8 @@ def main(argv=None):
         if a.render:
             print("rendered", killer_render.write_wav(base + ".wav", tracks, bpm, seed))
         if a.prompt:
-            pr = killer_render.song_prompt(c, a.prompt)
+            pr = killer_render.song_prompt(c, sp.get("killer_preset", a.prompt) if a.style else a.prompt,
+                                           tags=sp.get("tags"))
             print("prompt  ", killer_render.write_prompt(base, pr))
             print("style:", pr["style"])
     if a.chords:

@@ -70,13 +70,19 @@ def write_wav(path, tracks, bpm, seed=0):
     return save_wav(path, render_tracks(tracks, bpm, seed))
 
 
-def song_prompt(composer, preset_name="Drift Pad", lyrics=False):
+def song_prompt(composer, preset_name="Drift Pad", lyrics=False, tags=None):
     """Suno/Udio-style prompt built from the Killer profile of a preset, with the
     song's real tempo/key/form substituted for the random ones heart picks."""
     p = heart.make_prompt(PRESETS[preset_name], composer.seed, lyrics)
     keyname = ["C", "C#", "D", "Eb", "E", "F", "F#", "G", "Ab", "A", "Bb", "B"][composer.root % 12]
-    tags = [t for t in p["style"].split(", ") if not re.fullmatch(r"\d+ BPM", t)]
+    mine = list(tags or [])  # the user's own style tags lead the line
+    seen = {t.lower() for t in mine}
+    tags = mine + [t for t in p["style"].split(", ")
+                   if not re.fullmatch(r"\d+ BPM", t) and t.lower() not in seen]
     tags += [f"{composer.bpm} BPM", f"{keyname} {composer.scale_name}"]
+    tags = [t for t in tags if t.lower() != "no drums"]  # the song always has drums
+    if getattr(composer, "drum_style", "") == "boombap":
+        tags.append("boom bap drums")
     p["style"] = ", ".join(tags)
     p["song"] = {"seed": composer.seed, "bpm": composer.bpm, "key": keyname,
                  "scale": composer.scale_name,

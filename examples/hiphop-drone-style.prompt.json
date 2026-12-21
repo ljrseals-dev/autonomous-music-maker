@@ -1,0 +1,44 @@
+{
+  "title": "Neon Lantern #66",
+  "style": "drone ambient, cinematic, vintage hardware, hazy, expansive, hip hop style, top design quality, drone, kosmische, warm analog, floating, chiptune-like, hollow, analog warmth, lo-fi grit, cavernous reverb, 80 BPM, E minor, boom bap drums",
+  "description": "analog drone, padded envelope, square wave, cutoff 700 Hz, resonance 70%",
+  "source_preset": "Resonant Drone",
+  "profile": {
+    "character": "drone",
+    "envelope": "padded",
+    "wave": "square",
+    "era": "analog",
+    "cutoff": 700,
+    "resonance": 0.7,
+    "attack": 1.5,
+    "release": 2.5,
+    "reverb": 0.4,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "song": {
+    "seed": 7,
+    "bpm": 80,
+    "key": "E",
+    "scale": "minor",
+    "form": [
+      {
+        "section": "intro",
+        "bars": 2
+      },
+      {
+        "section": "verse",
+        "bars": 4
+      },
+      {
+        "section": "chorus",
+        "bars": 4
+      },
+      {
+        "section": "outro",
+        "bars": 2
+      }
+    ],
+    "bars": 12
+  }
+}

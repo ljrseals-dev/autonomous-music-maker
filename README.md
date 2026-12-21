@@ -12,13 +12,20 @@ python3 automusic.py                         # random 52-bar song -> song.mid
 python3 automusic.py -s 42 --form adaptive   # section lengths from SectionClock
 python3 automusic.py --scale dorian --swing 0.5 --chords --analyze
 python3 automusic.py -s 42 --render --prompt   # also song.wav + song.prompt.json/.txt
+python3 automusic.py --style "drone ambient, cinematic, hip hop, hazy" --prompt
 python3 example_song.py out.mid              # Endless Engine five-track song
 python3 -m unittest discover -s tests
 ```
 
 Flags: `-o`, `-s` seed, `--form short|song|adaptive`, `--bpm`,
 `--scale major|minor|dorian|mixolydian`, `--root`, `--swing 0..1`,
-`--no-hook`, `--chords`, `--analyze`, `--render`, `--prompt [PRESET]`.
+`--no-hook`, `--chords`, `--analyze`, `--render`, `--prompt [PRESET]`, `--style "tags"`.
+
+`--style` (see `styles.py`) maps Suno-style tags to settings: hip hop -> 88 BPM,
+swing 0.4, boom-bap drums, minor; drone/ambient/hazy -> slower, sparser lead;
+cinematic/dark -> minor; uplifting -> major. Explicit flags (`--bpm`, `--scale`,
+`--swing`) override it. Your tags also lead the `--prompt` style line, with
+common typos fixed ("hip hip" -> "hip hop").
 
 ## What is where
 
