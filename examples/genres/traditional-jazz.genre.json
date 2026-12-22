@@ -1,0 +1,107 @@
+{
+  "preset": {
+    "name": "Drift Pad",
+    "panel": {
+      "Osc1 Wave": "saw",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.8,
+      "Osc2 Detune": 0.12,
+      "Filter Cutoff": 2400,
+      "Env Attack": 1.2,
+      "Env Release": 2.0,
+      "Env Sustain": 0.8,
+      "Reverb Amount": 0.5,
+      "Osc Drift": 0.02
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.2
+      ]
+    ]
+  },
+  "profile": {
+    "character": "pad",
+    "envelope": "padded",
+    "wave": "saw",
+    "era": "lo-fi analog",
+    "cutoff": 2400,
+    "resonance": 0.2,
+    "attack": 1.2,
+    "release": 2.0,
+    "reverb": 0.5,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Traditional Jazz #1",
+      "style": "traditional jazz, piano comping, walking upright bass, brushes, horns, dynamic, warm, natural, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 104 BPM, D dorian",
+      "description": "Produce a traditional jazz track at 104 BPM in D dorian. Piano comping, walking upright bass, brushes, horns, live room. Mix: dynamic, warm, natural, spontaneous. Feel: swing and interplay, finger snaps; flavour of whiskey and smoke, improvisation; atmosphere of tobacco and old wood.",
+      "source_preset": "Drift Pad",
+      "profile": {
+        "character": "pad",
+        "envelope": "padded",
+        "wave": "saw",
+        "era": "lo-fi analog",
+        "cutoff": 2400,
+        "resonance": 0.2,
+        "attack": 1.2,
+        "release": 2.0,
+        "reverb": 0.5,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 48,
+        "name": "Traditional Jazz",
+        "category": "Jazz / Classical / Other",
+        "slug": "traditional-jazz"
+      },
+      "senses": {
+        "sight": "vintage smoky film noir",
+        "hearing": "piano comping, walking upright bass, brushes, horns, live room",
+        "taste": "whiskey and smoke, improvisation",
+        "smell": "tobacco and old wood",
+        "touch": "swing and interplay, finger snaps"
+      },
+      "reference_artists": [
+        "Miles Davis",
+        "John Coltrane",
+        "Bill Evans"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 104,
+        "key": "D",
+        "scale": "dorian",
+        "drums": "jazz",
+        "swing": 0.6,
+        "programs": [
+          0,
+          32,
+          56
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

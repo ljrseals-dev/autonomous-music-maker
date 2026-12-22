@@ -1,0 +1,97 @@
+{
+  "preset": {
+    "name": "Novelty Lead",
+    "panel": {
+      "Osc1 Wave": "sine",
+      "LFO Rate": 6.0,
+      "Mod Wheel": 0.6,
+      "Filter Cutoff": 5000,
+      "Env Attack": 0.05,
+      "Env Release": 0.4
+    },
+    "matrix": []
+  },
+  "profile": {
+    "character": "theremin",
+    "envelope": "sustained",
+    "wave": "sine",
+    "era": "analog",
+    "cutoff": 5000,
+    "resonance": 0.2,
+    "attack": 0.05,
+    "release": 0.4,
+    "reverb": 0.0,
+    "lfo_rate": 6.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "K-Pop #1",
+      "style": "k pop, maximalist hybrid production, tight programmed drums, varied bright synths, layered processed vocal, loud, bright, dense, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 109 BPM, D minor",
+      "description": "Produce a k-pop track at 109 BPM in D minor. Maximalist hybrid production, tight programmed drums, varied bright synths, layered processed vocal, drop structure. Mix: loud, bright, dense, precise. Feel: precise and explosive; flavour of candy and spice, spectacle; atmosphere of perfume and stage smoke.",
+      "source_preset": "Novelty Lead",
+      "profile": {
+        "character": "theremin",
+        "envelope": "sustained",
+        "wave": "sine",
+        "era": "analog",
+        "cutoff": 5000,
+        "resonance": 0.2,
+        "attack": 0.05,
+        "release": 0.4,
+        "reverb": 0.0,
+        "lfo_rate": 6.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 55,
+        "name": "K-Pop",
+        "category": "Jazz / Classical / Other",
+        "slug": "k-pop"
+      },
+      "senses": {
+        "sight": "polished colourful maximalism",
+        "hearing": "maximalist hybrid production, tight programmed drums, varied bright synths, layered processed vocal, drop structure",
+        "taste": "candy and spice, spectacle",
+        "smell": "perfume and stage smoke",
+        "touch": "precise and explosive"
+      },
+      "reference_artists": [
+        "BTS",
+        "BLACKPINK",
+        "TWICE"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 109,
+        "key": "D",
+        "scale": "minor",
+        "drums": "four",
+        "swing": 0.0,
+        "programs": [
+          90,
+          39,
+          81
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

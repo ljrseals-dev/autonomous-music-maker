@@ -1,0 +1,97 @@
+{
+  "preset": {
+    "name": "Novelty Lead",
+    "panel": {
+      "Osc1 Wave": "sine",
+      "LFO Rate": 6.0,
+      "Mod Wheel": 0.6,
+      "Filter Cutoff": 5000,
+      "Env Attack": 0.05,
+      "Env Release": 0.4
+    },
+    "matrix": []
+  },
+  "profile": {
+    "character": "theremin",
+    "envelope": "sustained",
+    "wave": "sine",
+    "era": "analog",
+    "cutoff": 5000,
+    "resonance": 0.2,
+    "attack": 0.05,
+    "release": 0.4,
+    "reverb": 0.0,
+    "lfo_rate": 6.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Synth-Pop New Wave #1",
+      "style": "synth-pop / new wave, analog polysynth, LinnDrum, gated-reverb snare, synth bass, wide stereo, controlled low-mids, bright highs, 1980s, glowing, warm, soft, glassy, dry and close, 124 BPM, D minor",
+      "description": "Produce a synth-pop / new wave track at 124 BPM in D minor. Analog polysynth, LinnDrum, gated-reverb snare, synth bass, chorus pads. Mix: wide stereo, controlled low-mids, bright highs, vocal centre. Feel: tight precise strikes, light sidechain breathing; flavour of bittersweet, cool warmth; atmosphere of new plastic and ozone.",
+      "source_preset": "Novelty Lead",
+      "profile": {
+        "character": "theremin",
+        "envelope": "sustained",
+        "wave": "sine",
+        "era": "analog",
+        "cutoff": 5000,
+        "resonance": 0.2,
+        "attack": 0.05,
+        "release": 0.4,
+        "reverb": 0.0,
+        "lfo_rate": 6.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 1,
+        "name": "Synth-Pop / New Wave",
+        "category": "Pop",
+        "slug": "synth-pop-new-wave"
+      },
+      "senses": {
+        "sight": "geometric minimalism, early-MTV abstraction",
+        "hearing": "analog polysynth, LinnDrum, gated-reverb snare, synth bass, chorus pads",
+        "taste": "bittersweet, cool warmth",
+        "smell": "new plastic and ozone",
+        "touch": "tight precise strikes, light sidechain breathing"
+      },
+      "reference_artists": [
+        "Eurythmics",
+        "Depeche Mode",
+        "Human League"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 124,
+        "key": "D",
+        "scale": "minor",
+        "drums": "four",
+        "swing": 0.0,
+        "programs": [
+          89,
+          38,
+          81
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

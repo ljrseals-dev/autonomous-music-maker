@@ -1,0 +1,107 @@
+{
+  "preset": {
+    "name": "Killer Bass",
+    "panel": {
+      "Osc1 Wave": "saw",
+      "Osc1 Level": 1.0,
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.5,
+      "Filter Cutoff": 400,
+      "Filter Resonance": 0.9,
+      "Env Attack": 0.01,
+      "Env Sustain": 0.2,
+      "Killer Mode": 1.0,
+      "Osc Drift": 0.01
+    },
+    "matrix": [
+      [
+        "ENV",
+        "FILTER_FREQ",
+        0.6
+      ]
+    ]
+  },
+  "profile": {
+    "character": "bass",
+    "envelope": "plucky",
+    "wave": "saw",
+    "era": "lo-fi analog",
+    "cutoff": 400,
+    "resonance": 0.9,
+    "attack": 0.01,
+    "release": 0.3,
+    "reverb": 0.0,
+    "lfo_rate": 5.0,
+    "killer_mode": true
+  },
+  "prompts": [
+    {
+      "title": "Latin Trap #1",
+      "style": "latin trap, glided sub 808, triplet hi-hats, dark hovering synth, auto-tuned Spanish vocal and ad-libs, sub-heavy, sparse, heavy, 1970s, staccato, snappy, fat, rich, sidechained, lo-fi grit, raw analog imperfection, 140 BPM, D minor",
+      "description": "Produce a latin trap track at 140 BPM in D minor. Glided sub 808, triplet hi-hats, dark hovering synth, auto-tuned Spanish vocal and ad-libs. Mix: sub-heavy, sparse, heavy, trance-like. Feel: sub and space, the body sinks; flavour of dark rum and smoke; atmosphere of asphalt and rain.",
+      "source_preset": "Killer Bass",
+      "profile": {
+        "character": "bass",
+        "envelope": "plucky",
+        "wave": "saw",
+        "era": "lo-fi analog",
+        "cutoff": 400,
+        "resonance": 0.9,
+        "attack": 0.01,
+        "release": 0.3,
+        "reverb": 0.0,
+        "lfo_rate": 5.0,
+        "killer_mode": true
+      },
+      "genre": {
+        "n": 34,
+        "name": "Latin Trap",
+        "category": "Latin",
+        "slug": "latin-trap"
+      },
+      "senses": {
+        "sight": "dark urban neon",
+        "hearing": "glided sub 808, triplet hi-hats, dark hovering synth, auto-tuned Spanish vocal and ad-libs",
+        "taste": "dark rum and smoke",
+        "smell": "asphalt and rain",
+        "touch": "sub and space, the body sinks"
+      },
+      "reference_artists": [
+        "Bad Bunny",
+        "Anuel AA",
+        "Farruko"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 140,
+        "key": "D",
+        "scale": "minor",
+        "drums": "trap",
+        "swing": 0.0,
+        "programs": [
+          95,
+          39,
+          80
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

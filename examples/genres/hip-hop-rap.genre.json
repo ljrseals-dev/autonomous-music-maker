@@ -1,0 +1,107 @@
+{
+  "preset": {
+    "name": "Killer Bass",
+    "panel": {
+      "Osc1 Wave": "saw",
+      "Osc1 Level": 1.0,
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.5,
+      "Filter Cutoff": 400,
+      "Filter Resonance": 0.9,
+      "Env Attack": 0.01,
+      "Env Sustain": 0.2,
+      "Killer Mode": 1.0,
+      "Osc Drift": 0.01
+    },
+    "matrix": [
+      [
+        "ENV",
+        "FILTER_FREQ",
+        0.6
+      ]
+    ]
+  },
+  "profile": {
+    "character": "bass",
+    "envelope": "plucky",
+    "wave": "saw",
+    "era": "lo-fi analog",
+    "cutoff": 400,
+    "resonance": 0.9,
+    "attack": 0.01,
+    "release": 0.3,
+    "reverb": 0.0,
+    "lfo_rate": 5.0,
+    "killer_mode": true
+  },
+  "prompts": [
+    {
+      "title": "Hip-Hop Rap #1",
+      "style": "hip-hop / rap, sub-heavy sidechained 808, punchy kick, snappy snare, rolling hats, hard, clear, bass-heavy, 1970s, staccato, snappy, fat, rich, sidechained, lo-fi grit, raw analog imperfection, 88 BPM, D minor",
+      "description": "Produce a hip-hop / rap track at 88 BPM in D minor. Sub-heavy sidechained 808, punchy kick, snappy snare, rolling hats, chopped samples, dry vocal. Mix: hard, clear, bass-heavy, vocal dry and forward. Feel: punch and space, the head nods; flavour of black coffee and concrete; atmosphere of asphalt and money.",
+      "source_preset": "Killer Bass",
+      "profile": {
+        "character": "bass",
+        "envelope": "plucky",
+        "wave": "saw",
+        "era": "lo-fi analog",
+        "cutoff": 400,
+        "resonance": 0.9,
+        "attack": 0.01,
+        "release": 0.3,
+        "reverb": 0.0,
+        "lfo_rate": 5.0,
+        "killer_mode": true
+      },
+      "genre": {
+        "n": 16,
+        "name": "Hip-Hop / Rap",
+        "category": "R&B / Hip-Hop",
+        "slug": "hip-hop-rap"
+      },
+      "senses": {
+        "sight": "street, bold, graphic",
+        "hearing": "sub-heavy sidechained 808, punchy kick, snappy snare, rolling hats, chopped samples, dry vocal",
+        "taste": "black coffee and concrete",
+        "smell": "asphalt and money",
+        "touch": "punch and space, the head nods"
+      },
+      "reference_artists": [
+        "Jay-Z",
+        "Kendrick Lamar",
+        "Nas"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 88,
+        "key": "D",
+        "scale": "minor",
+        "drums": "boombap",
+        "swing": 0.2,
+        "programs": [
+          89,
+          39,
+          4
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

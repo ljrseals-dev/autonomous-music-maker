@@ -1,0 +1,105 @@
+{
+  "preset": {
+    "name": "Glitch",
+    "panel": {
+      "Osc1 Wave": "square",
+      "LFO Wave": "S&H",
+      "LFO Rate": 18.0,
+      "Filter Cutoff": 1500,
+      "Filter Resonance": 0.6,
+      "Env Attack": 0.005,
+      "Env Release": 0.15,
+      "Killer Mode": 1.0
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.9
+      ]
+    ]
+  },
+  "profile": {
+    "character": "glitch",
+    "envelope": "stabbing",
+    "wave": "square",
+    "era": "lo-fi analog",
+    "cutoff": 1500,
+    "resonance": 0.6,
+    "attack": 0.005,
+    "release": 0.15,
+    "reverb": 0.0,
+    "lfo_rate": 18.0,
+    "killer_mode": true
+  },
+  "prompts": [
+    {
+      "title": "Electro Electro-House #1",
+      "style": "electro, electro house, dirty distorted bass, pounding kick, cutting rhythmic stabs, robotic vocoder, loud, bright, pulsing, 1970s, driving, bold, reedy, chiptune-like, dry and close, analog warmth, raw analog imperfection, 127 BPM, D minor",
+      "description": "Produce a electro / electro-house track at 127 BPM in D minor. Dirty distorted bass, pounding kick, cutting rhythmic stabs, robotic vocoder. Mix: loud, bright, pulsing, glitchy. Feel: pulse and glitch, jerking; flavour of soda and metal; atmosphere of plastic and electricity, an arcade.",
+      "source_preset": "Glitch",
+      "profile": {
+        "character": "glitch",
+        "envelope": "stabbing",
+        "wave": "square",
+        "era": "lo-fi analog",
+        "cutoff": 1500,
+        "resonance": 0.6,
+        "attack": 0.005,
+        "release": 0.15,
+        "reverb": 0.0,
+        "lfo_rate": 18.0,
+        "killer_mode": true
+      },
+      "genre": {
+        "n": 40,
+        "name": "Electro / Electro-House",
+        "category": "Dance / Electronic",
+        "slug": "electro-electro-house"
+      },
+      "senses": {
+        "sight": "neon robotic glitch",
+        "hearing": "dirty distorted bass, pounding kick, cutting rhythmic stabs, robotic vocoder",
+        "taste": "soda and metal",
+        "smell": "plastic and electricity, an arcade",
+        "touch": "pulse and glitch, jerking"
+      },
+      "reference_artists": [
+        "Justice",
+        "Boys Noize",
+        "Benny Benassi"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 127,
+        "key": "D",
+        "scale": "minor",
+        "drums": "fourfloor",
+        "swing": 0.0,
+        "programs": [
+          90,
+          39,
+          81
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

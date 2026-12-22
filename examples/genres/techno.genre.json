@@ -1,0 +1,105 @@
+{
+  "preset": {
+    "name": "Glitch",
+    "panel": {
+      "Osc1 Wave": "square",
+      "LFO Wave": "S&H",
+      "LFO Rate": 18.0,
+      "Filter Cutoff": 1500,
+      "Filter Resonance": 0.6,
+      "Env Attack": 0.005,
+      "Env Release": 0.15,
+      "Killer Mode": 1.0
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.9
+      ]
+    ]
+  },
+  "profile": {
+    "character": "glitch",
+    "envelope": "stabbing",
+    "wave": "square",
+    "era": "lo-fi analog",
+    "cutoff": 1500,
+    "resonance": 0.6,
+    "attack": 0.005,
+    "release": 0.15,
+    "reverb": 0.0,
+    "lfo_rate": 18.0,
+    "killer_mode": true
+  },
+  "prompts": [
+    {
+      "title": "Techno #1",
+      "style": "techno, hard distorted kick, resonant 303-style acid bass, grinding noise texture, minimal evolving arrangement, loud, industrial, relentless, 1970s, driving, bold, reedy, chiptune-like, dry and close, analog warmth, raw analog imperfection, 137 BPM, D minor",
+      "description": "Produce a techno track at 137 BPM in D minor. Hard distorted kick, resonant 303-style acid bass, grinding noise texture, minimal evolving arrangement. Mix: loud, industrial, relentless, mechanical. Feel: relentless and mechanical, loses time; flavour of metal and electricity; atmosphere of concrete and ozone.",
+      "source_preset": "Glitch",
+      "profile": {
+        "character": "glitch",
+        "envelope": "stabbing",
+        "wave": "square",
+        "era": "lo-fi analog",
+        "cutoff": 1500,
+        "resonance": 0.6,
+        "attack": 0.005,
+        "release": 0.15,
+        "reverb": 0.0,
+        "lfo_rate": 18.0,
+        "killer_mode": true
+      },
+      "genre": {
+        "n": 36,
+        "name": "Techno",
+        "category": "Dance / Electronic",
+        "slug": "techno"
+      },
+      "senses": {
+        "sight": "minimal industrial dark",
+        "hearing": "hard distorted kick, resonant 303-style acid bass, grinding noise texture, minimal evolving arrangement",
+        "taste": "metal and electricity",
+        "smell": "concrete and ozone",
+        "touch": "relentless and mechanical, loses time"
+      },
+      "reference_artists": [
+        "Jeff Mills",
+        "Richie Hawtin",
+        "Adam Beyer"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 137,
+        "key": "D",
+        "scale": "minor",
+        "drums": "fourfloor",
+        "swing": 0.0,
+        "programs": [
+          95,
+          38,
+          81
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

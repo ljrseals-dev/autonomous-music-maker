@@ -1,0 +1,1122 @@
+[
+ {
+  "n": 1,
+  "genre": "Synth-Pop / New Wave",
+  "style": "synth-pop / new wave, analog polysynth, LinnDrum, gated-reverb snare, synth bass, wide stereo, controlled low-mids, bright highs, 1980s, glowing, warm, soft, glassy, dry and close, 124 BPM, D minor",
+  "description": "Produce a synth-pop / new wave track at 124 BPM in D minor. Analog polysynth, LinnDrum, gated-reverb snare, synth bass, chorus pads. Mix: wide stereo, controlled low-mids, bright highs, vocal centre. Feel: tight precise strikes, light sidechain breathing; flavour of bittersweet, cool warmth; atmosphere of new plastic and ozone.",
+  "senses": {
+   "sight": "geometric minimalism, early-MTV abstraction",
+   "hearing": "analog polysynth, LinnDrum, gated-reverb snare, synth bass, chorus pads",
+   "taste": "bittersweet, cool warmth",
+   "smell": "new plastic and ozone",
+   "touch": "tight precise strikes, light sidechain breathing"
+  },
+  "song": {
+   "bpm": 124,
+   "key": "D",
+   "scale": "minor",
+   "drums": "four",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 2,
+  "genre": "Dance-Pop",
+  "style": "dance pop, bright saw lead, punchy kick, off-beat open hat, layered claps, kick/bass sidechain, high-pass everything else, vocal upfront, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 123 BPM, D minor",
+  "description": "Produce a dance-pop track at 123 BPM in D minor. Bright saw lead, punchy kick, off-beat open hat, layered claps, vocal stacks. Mix: kick/bass sidechain, high-pass everything else, vocal upfront, loud master. Feel: chest-lifting kick, pumping sidechain; flavour of sugary, carbonated, euphoric; atmosphere of hairspray and stage smoke.",
+  "senses": {
+   "sight": "glossy maximalist confetti",
+   "hearing": "bright saw lead, punchy kick, off-beat open hat, layered claps, vocal stacks",
+   "taste": "sugary, carbonated, euphoric",
+   "smell": "hairspray and stage smoke",
+   "touch": "chest-lifting kick, pumping sidechain"
+  },
+  "song": {
+   "bpm": 123,
+   "key": "D",
+   "scale": "minor",
+   "drums": "fourfloor",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 3,
+  "genre": "Electropop",
+  "style": "electropop, FM bells, square-wave bass, dry drum machine, vocoder texture, bright crisp highs, controlled low end, metallic sheen, 1970s, driving, bold, reedy, chiptune-like, dry and close, analog warmth, raw analog imperfection, 108 BPM, D minor",
+  "description": "Produce a electropop track at 108 BPM in D minor. FM bells, square-wave bass, dry drum machine, vocoder texture. Mix: bright crisp highs, controlled low end, metallic sheen. Feel: static-prickly highs, mechanical movement; flavour of artificial fruit, knowingly synthetic; atmosphere of cold metal and electricity.",
+  "senses": {
+   "sight": "neon chrome, cold and shiny",
+   "hearing": "FM bells, square-wave bass, dry drum machine, vocoder texture",
+   "taste": "artificial fruit, knowingly synthetic",
+   "smell": "cold metal and electricity",
+   "touch": "static-prickly highs, mechanical movement"
+  },
+  "song": {
+   "bpm": 108,
+   "key": "D",
+   "scale": "minor",
+   "drums": "four",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 4,
+  "genre": "Teen Pop",
+  "style": "teen pop, acoustic guitar strum, warm synth pad, clean kit, stacked thirds and fifths harmonies, vocal king, bright, wide harmonies, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 114 BPM, D major",
+  "description": "Produce a teen pop track at 114 BPM in D major. Acoustic guitar strum, warm synth pad, clean kit, stacked thirds and fifths harmonies. Mix: vocal king, bright, wide harmonies, soft round kick. Feel: soft and bouncy, a hug not a slap; flavour of vanilla and strawberry; atmosphere of bubblegum and clean laundry.",
+  "senses": {
+   "sight": "sunlit magazine-cover clean",
+   "hearing": "acoustic guitar strum, warm synth pad, clean kit, stacked thirds and fifths harmonies",
+   "taste": "vanilla and strawberry",
+   "smell": "bubblegum and clean laundry",
+   "touch": "soft and bouncy, a hug not a slap"
+  },
+  "song": {
+   "bpm": 114,
+   "key": "D",
+   "scale": "major",
+   "drums": "four",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 5,
+  "genre": "Adult Contemporary",
+  "style": "adult contemporary, piano or electric piano, strings, soft brushes, warm plate reverb, warm, enveloping, wide bed, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 91 BPM, D major",
+  "description": "Produce a adult contemporary track at 91 BPM in D major. Piano or electric piano, strings, soft brushes, warm plate reverb. Mix: warm, enveloping, wide bed, dynamic master. Feel: blanket-warm low end, relaxed; flavour of hot tea with honey; atmosphere of candle wax and old books.",
+  "senses": {
+   "sight": "warm soft-focus",
+   "hearing": "piano or electric piano, strings, soft brushes, warm plate reverb",
+   "taste": "hot tea with honey",
+   "smell": "candle wax and old books",
+   "touch": "blanket-warm low end, relaxed"
+  },
+  "song": {
+   "bpm": 91,
+   "key": "D",
+   "scale": "major",
+   "drums": "ballad",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 6,
+  "genre": "Pop Rock",
+  "style": "pop rock, double-tracked crunch guitar, live drums with room mics, DI plus amp bass, open, energetic, guitars L/R, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 113 BPM, D major",
+  "description": "Produce a pop rock track at 113 BPM in D major. Double-tracked crunch guitar, live drums with room mics, DI plus amp bass. Mix: open, energetic, guitars L/R, vocal slightly forward. Feel: firm and driving, kick pushes, snare cracks; flavour of sparkling water, clean finish; atmosphere of cut grass and gasoline.",
+  "senses": {
+   "sight": "daylight, open",
+   "hearing": "double-tracked crunch guitar, live drums with room mics, DI plus amp bass",
+   "taste": "sparkling water, clean finish",
+   "smell": "cut grass and gasoline",
+   "touch": "firm and driving, kick pushes, snare cracks"
+  },
+  "song": {
+   "bpm": 113,
+   "key": "D",
+   "scale": "major",
+   "drums": "rock",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 7,
+  "genre": "Classic Rock",
+  "style": "classic rock, tube-amp guitar, live drums, bass amp, optional Hammond, warm, weighty, roomy drums, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 102 BPM, D mixolydian",
+  "description": "Produce a classic rock track at 102 BPM in D mixolydian. Tube-amp guitar, live drums, bass amp, optional Hammond, analog console colour. Mix: warm, weighty, roomy drums, natural dynamics. Feel: heavy, chest-hitting guitar, air moving; flavour of whiskey and smoke; atmosphere of tube heat and dust.",
+  "senses": {
+   "sight": "leather, denim, stage amps",
+   "hearing": "tube-amp guitar, live drums, bass amp, optional Hammond, analog console colour",
+   "taste": "whiskey and smoke",
+   "smell": "tube heat and dust",
+   "touch": "heavy, chest-hitting guitar, air moving"
+  },
+  "song": {
+   "bpm": 102,
+   "key": "D",
+   "scale": "mixolydian",
+   "drums": "rock",
+   "swing": 0.15
+  }
+ },
+ {
+  "n": 8,
+  "genre": "Hard Rock",
+  "style": "hard rock, high-gain double-tracked guitars, double kick, cracking snare, distorted bass, loud, aggressive, dense guitars, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 124 BPM, D minor",
+  "description": "Produce a hard rock track at 124 BPM in D minor. High-gain double-tracked guitars, double kick, cracking snare, distorted bass. Mix: loud, aggressive, dense guitars, mid-focused bass. Feel: punch and pressure, the body tenses; flavour of chili and iron; atmosphere of sweat and amp dust.",
+  "senses": {
+   "sight": "high contrast, aggressive",
+   "hearing": "high-gain double-tracked guitars, double kick, cracking snare, distorted bass",
+   "taste": "chili and iron",
+   "smell": "sweat and amp dust",
+   "touch": "punch and pressure, the body tenses"
+  },
+  "song": {
+   "bpm": 124,
+   "key": "D",
+   "scale": "minor",
+   "drums": "rock",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 9,
+  "genre": "Punk Rock",
+  "style": "punk rock, downstroked guitar, fast dry drums, picked bass, shouted vocal, raw, immediate, dry, 1970s, driving, bold, reedy, chiptune-like, dry and close, analog warmth, raw analog imperfection, 174 BPM, D major",
+  "description": "Produce a punk rock track at 174 BPM in D major. Downstroked guitar, fast dry drums, picked bass, shouted vocal, no polish. Mix: raw, immediate, dry, midrange-focused. Feel: fast sharp snap, pogoing; flavour of cheap beer and adrenaline; atmosphere of damp basement and marker fumes.",
+  "senses": {
+   "sight": "DIY flyers and basements",
+   "hearing": "downstroked guitar, fast dry drums, picked bass, shouted vocal, no polish",
+   "taste": "cheap beer and adrenaline",
+   "smell": "damp basement and marker fumes",
+   "touch": "fast sharp snap, pogoing"
+  },
+  "song": {
+   "bpm": 174,
+   "key": "D",
+   "scale": "major",
+   "drums": "rock",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 10,
+  "genre": "Grunge",
+  "style": "grunge, detuned fuzz guitar, loose room-heavy drums, fuzz bass, quiet verse loud chorus, dynamic, roomy, dry doubled vocal, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 117 BPM, D minor",
+  "description": "Produce a grunge track at 117 BPM in D minor. Detuned fuzz guitar, loose room-heavy drums, fuzz bass, quiet verse loud chorus. Mix: dynamic, roomy, dry doubled vocal, uneven human feel. Feel: loose and heavy, damaged guitar; flavour of mold and honey, beautiful mess; atmosphere of rain and old carpet.",
+  "senses": {
+   "sight": "flannel, dirt, decay",
+   "hearing": "detuned fuzz guitar, loose room-heavy drums, fuzz bass, quiet verse loud chorus",
+   "taste": "mold and honey, beautiful mess",
+   "smell": "rain and old carpet",
+   "touch": "loose and heavy, damaged guitar"
+  },
+  "song": {
+   "bpm": 117,
+   "key": "D",
+   "scale": "minor",
+   "drums": "rock",
+   "swing": 0.1
+  }
+ },
+ {
+  "n": 11,
+  "genre": "Alternative Rock",
+  "style": "alternative rock, clean/dirty guitar switching, roomy drums, chorus-delay-filter effects, buried vocal, textured, dynamic, mid-focused, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 113 BPM, D minor",
+  "description": "Produce a alternative rock track at 113 BPM in D minor. Clean/dirty guitar switching, roomy drums, chorus-delay-filter effects, buried vocal. Mix: textured, dynamic, mid-focused, atmospheric. Feel: textured and shifting, sways and pauses; flavour of green tea and static; atmosphere of rain on concrete and old books.",
+  "senses": {
+   "sight": "muted colours, ambiguous",
+   "hearing": "clean/dirty guitar switching, roomy drums, chorus-delay-filter effects, buried vocal",
+   "taste": "green tea and static",
+   "smell": "rain on concrete and old books",
+   "touch": "textured and shifting, sways and pauses"
+  },
+  "song": {
+   "bpm": 113,
+   "key": "D",
+   "scale": "minor",
+   "drums": "rock",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 12,
+  "genre": "Indie Rock",
+  "style": "indie rock, jangle single-coil guitar, simple kit in a small room, round bass, natural vocal, intimate, close, quiet-loud dynamics, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 119 BPM, D major",
+  "description": "Produce a indie rock track at 119 BPM in D major. Jangle single-coil guitar, simple kit in a small room, round bass, natural vocal. Mix: intimate, close, quiet-loud dynamics, lo-fi texture. Feel: close and gentle, leaning in; flavour of homemade bread, honest; atmosphere of wood and dust.",
+  "senses": {
+   "sight": "handmade, limited palette",
+   "hearing": "jangle single-coil guitar, simple kit in a small room, round bass, natural vocal",
+   "taste": "homemade bread, honest",
+   "smell": "wood and dust",
+   "touch": "close and gentle, leaning in"
+  },
+  "song": {
+   "bpm": 119,
+   "key": "D",
+   "scale": "major",
+   "drums": "rock",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 13,
+  "genre": "Progressive Rock",
+  "style": "progressive rock, vintage keys, Mellotron, flute, complex drums, wide, dynamic, architectural, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 133 BPM, D dorian",
+  "description": "Produce a progressive rock track at 133 BPM in D dorian. Vintage keys, Mellotron, flute, complex drums, through-composed long structure. Mix: wide, dynamic, architectural, each instrument distinct. Feel: shifting and demanding, for listening; flavour of spiced wine, acquired; atmosphere of old paper and incense.",
+  "senses": {
+   "sight": "intricate surreal gatefold",
+   "hearing": "vintage keys, Mellotron, flute, complex drums, through-composed long structure",
+   "taste": "spiced wine, acquired",
+   "smell": "old paper and incense",
+   "touch": "shifting and demanding, for listening"
+  },
+  "song": {
+   "bpm": 133,
+   "key": "D",
+   "scale": "dorian",
+   "drums": "rock",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 14,
+  "genre": "Metal / Heavy Metal",
+  "style": "metal, heavy metal, high-gain scooped guitars, double kick, triggered snare, distorted mid bass, loud, dense, crushing, 1970s, driving, bold, reedy, chiptune-like, dry and close, analog warmth, raw analog imperfection, 199 BPM, D minor",
+  "description": "Produce a metal / heavy metal track at 199 BPM in D minor. High-gain scooped guitars, double kick, triggered snare, distorted mid bass. Mix: loud, dense, crushing, wall of guitar. Feel: crushing and fast, headbanging; flavour of blood and iron; atmosphere of sulfur and hot metal.",
+  "senses": {
+   "sight": "dark leather and spikes",
+   "hearing": "high-gain scooped guitars, double kick, triggered snare, distorted mid bass",
+   "taste": "blood and iron",
+   "smell": "sulfur and hot metal",
+   "touch": "crushing and fast, headbanging"
+  },
+  "song": {
+   "bpm": 199,
+   "key": "D",
+   "scale": "minor",
+   "drums": "metal",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 15,
+  "genre": "Contemporary R&B",
+  "style": "contemporary r&b, tuned glided 808, finger snaps, Rhodes with chorus, layered vocal runs, warm, low-end focused, crisp snaps, 1970s, staccato, snappy, fat, rich, sidechained, lo-fi grit, raw analog imperfection, 72 BPM, D minor",
+  "description": "Produce a contemporary r&b track at 72 BPM in D minor. Tuned glided 808, finger snaps, Rhodes with chorus, layered vocal runs, subtle auto-tune. Mix: warm, low-end focused, crisp snaps. Feel: warm and close, slow movement; flavour of honey and silk; atmosphere of shea butter and candle smoke.",
+  "senses": {
+   "sight": "soft-focus warm lighting",
+   "hearing": "tuned glided 808, finger snaps, Rhodes with chorus, layered vocal runs, subtle auto-tune",
+   "taste": "honey and silk",
+   "smell": "shea butter and candle smoke",
+   "touch": "warm and close, slow movement"
+  },
+  "song": {
+   "bpm": 72,
+   "key": "D",
+   "scale": "minor",
+   "drums": "rnb",
+   "swing": 0.1
+  }
+ },
+ {
+  "n": 16,
+  "genre": "Hip-Hop / Rap",
+  "style": "hip-hop / rap, sub-heavy sidechained 808, punchy kick, snappy snare, rolling hats, hard, clear, bass-heavy, 1970s, staccato, snappy, fat, rich, sidechained, lo-fi grit, raw analog imperfection, 88 BPM, D minor",
+  "description": "Produce a hip-hop / rap track at 88 BPM in D minor. Sub-heavy sidechained 808, punchy kick, snappy snare, rolling hats, chopped samples, dry vocal. Mix: hard, clear, bass-heavy, vocal dry and forward. Feel: punch and space, the head nods; flavour of black coffee and concrete; atmosphere of asphalt and money.",
+  "senses": {
+   "sight": "street, bold, graphic",
+   "hearing": "sub-heavy sidechained 808, punchy kick, snappy snare, rolling hats, chopped samples, dry vocal",
+   "taste": "black coffee and concrete",
+   "smell": "asphalt and money",
+   "touch": "punch and space, the head nods"
+  },
+  "song": {
+   "bpm": 88,
+   "key": "D",
+   "scale": "minor",
+   "drums": "boombap",
+   "swing": 0.2
+  }
+ },
+ {
+  "n": 17,
+  "genre": "Trap",
+  "style": "trap, long glided 808 sub, rolling triplet hats, dark minor synth, auto-tuned vocal, sub-heavy, sparse, 808 felt more than heard, 1970s, staccato, snappy, fat, rich, sidechained, lo-fi grit, raw analog imperfection, 144 BPM, D minor",
+  "description": "Produce a trap track at 144 BPM in D minor. Long glided 808 sub, rolling triplet hats, dark minor synth, auto-tuned vocal, sparse. Mix: sub-heavy, sparse, 808 felt more than heard. Feel: sub and space, the body sinks; flavour of lean and smoke, hypnotic; atmosphere of purple haze and cold air.",
+  "senses": {
+   "sight": "dark neon minimalism",
+   "hearing": "long glided 808 sub, rolling triplet hats, dark minor synth, auto-tuned vocal, sparse",
+   "taste": "lean and smoke, hypnotic",
+   "smell": "purple haze and cold air",
+   "touch": "sub and space, the body sinks"
+  },
+  "song": {
+   "bpm": 144,
+   "key": "D",
+   "scale": "minor",
+   "drums": "trap",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 18,
+  "genre": "Boom Bap",
+  "style": "boom bap, sampled chopped drums, vinyl noise, filtered sample loop, upright or sub bass, warm, mid-focused, punchy, 1980s, tight, aggressive, hissing, airy, lo-fi grit, dry and close, 92 BPM, D minor",
+  "description": "Produce a boom bap track at 92 BPM in D minor. Sampled chopped drums, vinyl noise, filtered sample loop, upright or sub bass. Mix: warm, mid-focused, punchy, vinyl layer. Feel: punch and grit, the head bobs; flavour of old whiskey and dust; atmosphere of vinyl and basement.",
+  "senses": {
+   "sight": "dusty, grainy, old-school",
+   "hearing": "sampled chopped drums, vinyl noise, filtered sample loop, upright or sub bass",
+   "taste": "old whiskey and dust",
+   "smell": "vinyl and basement",
+   "touch": "punch and grit, the head bobs"
+  },
+  "song": {
+   "bpm": 92,
+   "key": "D",
+   "scale": "minor",
+   "drums": "boombap",
+   "swing": 0.35
+  }
+ },
+ {
+  "n": 19,
+  "genre": "Neo-Soul",
+  "style": "neo soul, warm chorused Rhodes, jazz chords, live drums behind the beat, round melodic bass, warm, dynamic, loose and human, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 75 BPM, D dorian",
+  "description": "Produce a neo-soul track at 75 BPM in D dorian. Warm chorused Rhodes, jazz chords, live drums behind the beat, round melodic bass, rich harmonies. Mix: warm, dynamic, loose and human. Feel: loose and warm, swaying; flavour of herbal tea and dark chocolate; atmosphere of incense and wood.",
+  "senses": {
+   "sight": "earth tones, natural light",
+   "hearing": "warm chorused Rhodes, jazz chords, live drums behind the beat, round melodic bass, rich harmonies",
+   "taste": "herbal tea and dark chocolate",
+   "smell": "incense and wood",
+   "touch": "loose and warm, swaying"
+  },
+  "song": {
+   "bpm": 75,
+   "key": "D",
+   "scale": "dorian",
+   "drums": "rnb",
+   "swing": 0.3
+  }
+ },
+ {
+  "n": 20,
+  "genre": "Funk",
+  "style": "funk, slap bass, clean wah rhythm guitar, tight dry drums, bright horn stabs, dynamic, rhythmic, snap and groove, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 101 BPM, D dorian",
+  "description": "Produce a funk track at 101 BPM in D dorian. Slap bass, clean wah rhythm guitar, tight dry drums, bright horn stabs. Mix: dynamic, rhythmic, snap and groove. Feel: snap and groove, involuntary movement; flavour of citrus and spice; atmosphere of sweat and perfume.",
+  "senses": {
+   "sight": "colourful, flamboyant, retro",
+   "hearing": "slap bass, clean wah rhythm guitar, tight dry drums, bright horn stabs",
+   "taste": "citrus and spice",
+   "smell": "sweat and perfume",
+   "touch": "snap and groove, involuntary movement"
+  },
+  "song": {
+   "bpm": 101,
+   "key": "D",
+   "scale": "dorian",
+   "drums": "funk",
+   "swing": 0.1
+  }
+ },
+ {
+  "n": 21,
+  "genre": "Soul",
+  "style": "soul, Leslie Hammond organ, brass section, live roomy drums, raw emotional vocal, warm, heavy, dynamic, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 73 BPM, D major",
+  "description": "Produce a soul track at 73 BPM in D major. Leslie Hammond organ, brass section, live roomy drums, raw emotional vocal. Mix: warm, heavy, dynamic, vocal aching. Feel: warm and heavy, the vocal aches; flavour of red wine and honey; atmosphere of church incense and old wood.",
+  "senses": {
+   "sight": "warm analog vintage",
+   "hearing": "Leslie Hammond organ, brass section, live roomy drums, raw emotional vocal",
+   "taste": "red wine and honey",
+   "smell": "church incense and old wood",
+   "touch": "warm and heavy, the vocal aches"
+  },
+  "song": {
+   "bpm": 73,
+   "key": "D",
+   "scale": "major",
+   "drums": "rock",
+   "swing": 0.25
+  }
+ },
+ {
+  "n": 22,
+  "genre": "Gospel",
+  "style": "gospel, layered choir, full Leslie organ, bright rhythmic piano, driving live drums, dynamic, wide, large room reverb, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 113 BPM, D major",
+  "description": "Produce a gospel track at 113 BPM in D major. Layered choir, full Leslie organ, bright rhythmic piano, driving live drums, call-and-response. Mix: dynamic, wide, large room reverb, choir surrounds. Feel: lifted and full, hands raised; flavour of bread and wine, praise; atmosphere of incense and Sunday clothes.",
+  "senses": {
+   "sight": "bright communal joy",
+   "hearing": "layered choir, full Leslie organ, bright rhythmic piano, driving live drums, call-and-response",
+   "taste": "bread and wine, praise",
+   "smell": "incense and Sunday clothes",
+   "touch": "lifted and full, hands raised"
+  },
+  "song": {
+   "bpm": 113,
+   "key": "D",
+   "scale": "major",
+   "drums": "rock",
+   "swing": 0.3
+  }
+ },
+ {
+  "n": 23,
+  "genre": "Contemporary Country",
+  "style": "contemporary country, bright strummed acoustic, crying pedal steel with reverb, tight live drums, warm upfront vocal, clear, warm, vocal upfront, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 101 BPM, D major",
+  "description": "Produce a contemporary country track at 101 BPM in D major. Bright strummed acoustic, crying pedal steel with reverb, tight live drums, warm upfront vocal. Mix: clear, warm, vocal upfront, dynamic master. Feel: warm and steady, the body taps; flavour of sweet tea and barbecue; atmosphere of leather and hay.",
+  "senses": {
+   "sight": "clean modern Nashville",
+   "hearing": "bright strummed acoustic, crying pedal steel with reverb, tight live drums, warm upfront vocal",
+   "taste": "sweet tea and barbecue",
+   "smell": "leather and hay",
+   "touch": "warm and steady, the body taps"
+  },
+  "song": {
+   "bpm": 101,
+   "key": "D",
+   "scale": "major",
+   "drums": "rock",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 24,
+  "genre": "Country Pop",
+  "style": "country pop, rhythmic acoustic, clean electric with slight crunch, warm subtle pad, bright live drums, bright, friendly, loud, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 104 BPM, D major",
+  "description": "Produce a country pop track at 104 BPM in D major. Rhythmic acoustic, clean electric with slight crunch, warm subtle pad, bright live drums. Mix: bright, friendly, loud, vocal layered. Feel: bouncy and light; flavour of lemonade, sweet and tart; atmosphere of cut grass and sunscreen.",
+  "senses": {
+   "sight": "sunny and accessible",
+   "hearing": "rhythmic acoustic, clean electric with slight crunch, warm subtle pad, bright live drums",
+   "taste": "lemonade, sweet and tart",
+   "smell": "cut grass and sunscreen",
+   "touch": "bouncy and light"
+  },
+  "song": {
+   "bpm": 104,
+   "key": "D",
+   "scale": "major",
+   "drums": "four",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 25,
+  "genre": "Bluegrass",
+  "style": "bluegrass, banjo, mandolin, fiddle, acoustic bass, natural, roomy, dynamic, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 129 BPM, D major",
+  "description": "Produce a bluegrass track at 129 BPM in D major. Banjo, mandolin, fiddle, acoustic bass, all acoustic, no drums, breakneck. Mix: natural, roomy, dynamic, close-mic. Feel: fast and intricate, claps along; flavour of moonshine and cornbread; atmosphere of pine and woodsmoke.",
+  "senses": {
+   "sight": "rural, earthy, traditional",
+   "hearing": "banjo, mandolin, fiddle, acoustic bass, all acoustic, no drums, breakneck",
+   "taste": "moonshine and cornbread",
+   "smell": "pine and woodsmoke",
+   "touch": "fast and intricate, claps along"
+  },
+  "song": {
+   "bpm": 129,
+   "key": "D",
+   "scale": "major",
+   "drums": "none",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 26,
+  "genre": "Country Rock",
+  "style": "country rock, overdriven southern guitar, roomy punchy drums, warm amp bass, gritty vocal, warm, dynamic, driving, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 114 BPM, D mixolydian",
+  "description": "Produce a country rock track at 114 BPM in D mixolydian. Overdriven southern guitar, roomy punchy drums, warm amp bass, gritty vocal. Mix: warm, dynamic, driving, roadhouse grit. Feel: drive and grit, stomping; flavour of bourbon and steak; atmosphere of gasoline and leather.",
+  "senses": {
+   "sight": "Southern roadhouse",
+   "hearing": "overdriven southern guitar, roomy punchy drums, warm amp bass, gritty vocal",
+   "taste": "bourbon and steak",
+   "smell": "gasoline and leather",
+   "touch": "drive and grit, stomping"
+  },
+  "song": {
+   "bpm": 114,
+   "key": "D",
+   "scale": "mixolydian",
+   "drums": "rock",
+   "swing": 0.1
+  }
+ },
+ {
+  "n": 27,
+  "genre": "Country Ballad",
+  "style": "country ballad, soft piano, crying steel guitar, brushes or soft kit, intimate close vocal, soft, aching, dynamic, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 60 BPM, D major",
+  "description": "Produce a country ballad track at 60 BPM in D major. Soft piano, crying steel guitar, brushes or soft kit, intimate close vocal. Mix: soft, aching, dynamic, quiet. Feel: soft and aching, the body stills; flavour of whiskey and tears, bittersweet; atmosphere of rain and old photographs.",
+  "senses": {
+   "sight": "soft intimate storytelling",
+   "hearing": "soft piano, crying steel guitar, brushes or soft kit, intimate close vocal",
+   "taste": "whiskey and tears, bittersweet",
+   "smell": "rain and old photographs",
+   "touch": "soft and aching, the body stills"
+  },
+  "song": {
+   "bpm": 60,
+   "key": "D",
+   "scale": "major",
+   "drums": "ballad",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 28,
+  "genre": "Outlaw Country",
+  "style": "outlaw country, Telecaster clean to slight crunch, walking bass, loose live drums, raw no-effects vocal, loose, driving, live and raw, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 112 BPM, D mixolydian",
+  "description": "Produce a outlaw country track at 112 BPM in D mixolydian. Telecaster clean to slight crunch, walking bass, loose live drums, raw no-effects vocal. Mix: loose, driving, live and raw. Feel: loose and driving, swaying; flavour of cheap whiskey and smoke; atmosphere of tobacco and sweat.",
+  "senses": {
+   "sight": "rough independent rebel",
+   "hearing": "Telecaster clean to slight crunch, walking bass, loose live drums, raw no-effects vocal",
+   "taste": "cheap whiskey and smoke",
+   "smell": "tobacco and sweat",
+   "touch": "loose and driving, swaying"
+  },
+  "song": {
+   "bpm": 112,
+   "key": "D",
+   "scale": "mixolydian",
+   "drums": "rock",
+   "swing": 0.3
+  }
+ },
+ {
+  "n": 29,
+  "genre": "Reggaeton",
+  "style": "reggaeton, dembow kick-snare, sidechained sub 808, bright synth pluck, upfront auto-tuned vocal, loud, bass-heavy, rhythmic, 1970s, staccato, snappy, fat, rich, sidechained, lo-fi grit, raw analog imperfection, 94 BPM, D minor",
+  "description": "Produce a reggaeton track at 94 BPM in D minor. Dembow kick-snare, sidechained sub 808, bright synth pluck, upfront auto-tuned vocal. Mix: loud, bass-heavy, rhythmic, vocal upfront. Feel: bounce and grind, the hips lock; flavour of rum and lime; atmosphere of tropical heat and perfume.",
+  "senses": {
+   "sight": "urban, colourful, tropical",
+   "hearing": "dembow kick-snare, sidechained sub 808, bright synth pluck, upfront auto-tuned vocal",
+   "taste": "rum and lime",
+   "smell": "tropical heat and perfume",
+   "touch": "bounce and grind, the hips lock"
+  },
+  "song": {
+   "bpm": 94,
+   "key": "D",
+   "scale": "minor",
+   "drums": "dembow",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 30,
+  "genre": "Latin Pop",
+  "style": "latin pop, strummed acoustic guitar, bright pad, live congas and shakers, warm layered vocal, bright, dynamic, warm, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 117 BPM, D major",
+  "description": "Produce a latin pop track at 117 BPM in D major. Strummed acoustic guitar, bright pad, live congas and shakers, warm layered vocal. Mix: bright, dynamic, warm, swaying. Feel: warm and swaying; flavour of mango and chili; atmosphere of sea salt and flowers.",
+  "senses": {
+   "sight": "bright romantic sunset",
+   "hearing": "strummed acoustic guitar, bright pad, live congas and shakers, warm layered vocal",
+   "taste": "mango and chili",
+   "smell": "sea salt and flowers",
+   "touch": "warm and swaying"
+  },
+  "song": {
+   "bpm": 117,
+   "key": "D",
+   "scale": "major",
+   "drums": "four",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 31,
+  "genre": "Regional Mexican",
+  "style": "regional mexican, bright accordion, pulsing tuba or bajo sexto, marching live drums, raw emotional vocal, dynamic, clear, authentic, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 113 BPM, D major",
+  "description": "Produce a regional mexican track at 113 BPM in D major. Bright accordion, pulsing tuba or bajo sexto, marching live drums, raw emotional vocal. Mix: dynamic, clear, authentic, raw. Feel: stomp and sway; flavour of corn and chili, hearty; atmosphere of dust and leather.",
+  "senses": {
+   "sight": "traditional, rural, proud",
+   "hearing": "bright accordion, pulsing tuba or bajo sexto, marching live drums, raw emotional vocal",
+   "taste": "corn and chili, hearty",
+   "smell": "dust and leather",
+   "touch": "stomp and sway"
+  },
+  "song": {
+   "bpm": 113,
+   "key": "D",
+   "scale": "major",
+   "drums": "ska",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 32,
+  "genre": "Tropical / Salsa",
+  "style": "tropical, salsa, driving piano montuno, punchy brass, tight timbales and congas, call-and-response, loud, dynamic, tight, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 207 BPM, D minor",
+  "description": "Produce a tropical / salsa track at 207 BPM in D minor. Driving piano montuno, punchy brass, tight timbales and congas, call-and-response. Mix: loud, dynamic, tight, explosive. Feel: fast and locked, the body spins; flavour of rum and spice; atmosphere of sweat and tropical flowers.",
+  "senses": {
+   "sight": "colourful communal heat",
+   "hearing": "driving piano montuno, punchy brass, tight timbales and congas, call-and-response",
+   "taste": "rum and spice",
+   "smell": "sweat and tropical flowers",
+   "touch": "fast and locked, the body spins"
+  },
+  "song": {
+   "bpm": 207,
+   "key": "D",
+   "scale": "minor",
+   "drums": "clave",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 33,
+  "genre": "Bachata",
+  "style": "bachata, melodic weeping requinto guitar, tight bongo, round simple bass, romantic reverb vocal, warm, dynamic, close, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 120 BPM, D minor",
+  "description": "Produce a bachata track at 120 BPM in D minor. Melodic weeping requinto guitar, tight bongo, round simple bass, romantic reverb vocal. Mix: warm, dynamic, close, romantic. Feel: close and swaying, holding close; flavour of sweet wine and chocolate; atmosphere of flowers and candle smoke.",
+  "senses": {
+   "sight": "romantic, intimate, warm",
+   "hearing": "melodic weeping requinto guitar, tight bongo, round simple bass, romantic reverb vocal",
+   "taste": "sweet wine and chocolate",
+   "smell": "flowers and candle smoke",
+   "touch": "close and swaying, holding close"
+  },
+  "song": {
+   "bpm": 120,
+   "key": "D",
+   "scale": "minor",
+   "drums": "ska",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 34,
+  "genre": "Latin Trap",
+  "style": "latin trap, glided sub 808, triplet hi-hats, dark hovering synth, auto-tuned Spanish vocal and ad-libs, sub-heavy, sparse, heavy, 1970s, staccato, snappy, fat, rich, sidechained, lo-fi grit, raw analog imperfection, 140 BPM, D minor",
+  "description": "Produce a latin trap track at 140 BPM in D minor. Glided sub 808, triplet hi-hats, dark hovering synth, auto-tuned Spanish vocal and ad-libs. Mix: sub-heavy, sparse, heavy, trance-like. Feel: sub and space, the body sinks; flavour of dark rum and smoke; atmosphere of asphalt and rain.",
+  "senses": {
+   "sight": "dark urban neon",
+   "hearing": "glided sub 808, triplet hi-hats, dark hovering synth, auto-tuned Spanish vocal and ad-libs",
+   "taste": "dark rum and smoke",
+   "smell": "asphalt and rain",
+   "touch": "sub and space, the body sinks"
+  },
+  "song": {
+   "bpm": 140,
+   "key": "D",
+   "scale": "minor",
+   "drums": "trap",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 35,
+  "genre": "House",
+  "style": "house, tight four-on-the-floor kick, deep sidechained bass, off-beat open hats, piano or synth stabs, loud, bass-focused, kick dominates, 1970s, staccato, snappy, fat, rich, sidechained, lo-fi grit, raw analog imperfection, 128 BPM, D minor",
+  "description": "Produce a house track at 128 BPM in D minor. Tight four-on-the-floor kick, deep sidechained bass, off-beat open hats, piano or synth stabs. Mix: loud, bass-focused, kick dominates, continuous movement. Feel: pulse and release, constant motion; flavour of water and salt, release; atmosphere of sweat and fog machine.",
+  "senses": {
+   "sight": "lights and sweat",
+   "hearing": "tight four-on-the-floor kick, deep sidechained bass, off-beat open hats, piano or synth stabs",
+   "taste": "water and salt, release",
+   "smell": "sweat and fog machine",
+   "touch": "pulse and release, constant motion"
+  },
+  "song": {
+   "bpm": 128,
+   "key": "D",
+   "scale": "minor",
+   "drums": "fourfloor",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 36,
+  "genre": "Techno",
+  "style": "techno, hard distorted kick, resonant 303-style acid bass, grinding noise texture, minimal evolving arrangement, loud, industrial, relentless, 1970s, driving, bold, reedy, chiptune-like, dry and close, analog warmth, raw analog imperfection, 137 BPM, D minor",
+  "description": "Produce a techno track at 137 BPM in D minor. Hard distorted kick, resonant 303-style acid bass, grinding noise texture, minimal evolving arrangement. Mix: loud, industrial, relentless, mechanical. Feel: relentless and mechanical, loses time; flavour of metal and electricity; atmosphere of concrete and ozone.",
+  "senses": {
+   "sight": "minimal industrial dark",
+   "hearing": "hard distorted kick, resonant 303-style acid bass, grinding noise texture, minimal evolving arrangement",
+   "taste": "metal and electricity",
+   "smell": "concrete and ozone",
+   "touch": "relentless and mechanical, loses time"
+  },
+  "song": {
+   "bpm": 137,
+   "key": "D",
+   "scale": "minor",
+   "drums": "fourfloor",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 37,
+  "genre": "Trance",
+  "style": "trance, wide emotional supersaw lead, rolling sidechained bass, filter risers, snare rolls, loud, wide, bright, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 135 BPM, D minor",
+  "description": "Produce a trance track at 135 BPM in D minor. Wide emotional supersaw lead, rolling sidechained bass, filter risers, snare rolls, explosive drop. Mix: loud, wide, bright, euphoric. Feel: lift and release, arms raised; flavour of energy drink and sunrise; atmosphere of cold air and light.",
+  "senses": {
+   "sight": "euphoric expansive sky",
+   "hearing": "wide emotional supersaw lead, rolling sidechained bass, filter risers, snare rolls, explosive drop",
+   "taste": "energy drink and sunrise",
+   "smell": "cold air and light",
+   "touch": "lift and release, arms raised"
+  },
+  "song": {
+   "bpm": 135,
+   "key": "D",
+   "scale": "minor",
+   "drums": "fourfloor",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 38,
+  "genre": "Dubstep",
+  "style": "dubstep, wobble growl bass, heavy sub, sparse snappy snare, tension build into heavy drop, loud, sub-heavy, heavy impact, 1970s, staccato, snappy, fat, rich, sidechained, lo-fi grit, raw analog imperfection, 140 BPM, D minor",
+  "description": "Produce a dubstep track at 140 BPM in D minor. Wobble growl bass, heavy sub, sparse snappy snare, tension build into heavy drop. Mix: loud, sub-heavy, heavy impact. Feel: sub and snap, headbang; flavour of metal and bass; atmosphere of smoke and electricity.",
+  "senses": {
+   "sight": "dark aggressive chaos",
+   "hearing": "wobble growl bass, heavy sub, sparse snappy snare, tension build into heavy drop",
+   "taste": "metal and bass",
+   "smell": "smoke and electricity",
+   "touch": "sub and snap, headbang"
+  },
+  "song": {
+   "bpm": 140,
+   "key": "D",
+   "scale": "minor",
+   "drums": "halftime",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 39,
+  "genre": "Drum & Bass",
+  "style": "drum & bass, chopped rolling breakbeat, deep sustained sub, fast varied hats, atmospheric pads, loud, bass-heavy, fast, 1970s, staccato, snappy, fat, rich, sidechained, lo-fi grit, raw analog imperfection, 179 BPM, D minor",
+  "description": "Produce a drum & bass track at 179 BPM in D minor. Chopped rolling breakbeat, deep sustained sub, fast varied hats, atmospheric pads. Mix: loud, bass-heavy, fast. Feel: fast and deep, a rush; flavour of coffee and adrenaline; atmosphere of rain and asphalt.",
+  "senses": {
+   "sight": "fast kinetic urban",
+   "hearing": "chopped rolling breakbeat, deep sustained sub, fast varied hats, atmospheric pads",
+   "taste": "coffee and adrenaline",
+   "smell": "rain and asphalt",
+   "touch": "fast and deep, a rush"
+  },
+  "song": {
+   "bpm": 179,
+   "key": "D",
+   "scale": "minor",
+   "drums": "breakbeat",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 40,
+  "genre": "Electro / Electro-House",
+  "style": "electro, electro house, dirty distorted bass, pounding kick, cutting rhythmic stabs, robotic vocoder, loud, bright, pulsing, 1970s, driving, bold, reedy, chiptune-like, dry and close, analog warmth, raw analog imperfection, 127 BPM, D minor",
+  "description": "Produce a electro / electro-house track at 127 BPM in D minor. Dirty distorted bass, pounding kick, cutting rhythmic stabs, robotic vocoder. Mix: loud, bright, pulsing, glitchy. Feel: pulse and glitch, jerking; flavour of soda and metal; atmosphere of plastic and electricity, an arcade.",
+  "senses": {
+   "sight": "neon robotic glitch",
+   "hearing": "dirty distorted bass, pounding kick, cutting rhythmic stabs, robotic vocoder",
+   "taste": "soda and metal",
+   "smell": "plastic and electricity, an arcade",
+   "touch": "pulse and glitch, jerking"
+  },
+  "song": {
+   "bpm": 127,
+   "key": "D",
+   "scale": "minor",
+   "drums": "fourfloor",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 41,
+  "genre": "Ambient",
+  "style": "ambient, long evolving pads, field-recording and noise textures, long hall reverb, no drums, quiet, dynamic, spacious, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 63 BPM, D dorian",
+  "description": "Produce a ambient track at 63 BPM in D dorian. Long evolving pads, field-recording and noise textures, long hall reverb, no drums. Mix: quiet, dynamic, spacious, weightless. Feel: float and dissolve, the body stills; flavour of water and air, timeless; atmosphere of rain and stone.",
+  "senses": {
+   "sight": "vast soft landscape",
+   "hearing": "long evolving pads, field-recording and noise textures, long hall reverb, no drums",
+   "taste": "water and air, timeless",
+   "smell": "rain and stone",
+   "touch": "float and dissolve, the body stills"
+  },
+  "song": {
+   "bpm": 63,
+   "key": "D",
+   "scale": "dorian",
+   "drums": "none",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 42,
+  "genre": "Downtempo / Trip-Hop",
+  "style": "downtempo / trip-hop, limping broken lo-fi beat, brooding sub bass, dusty filtered sample, ethereal reverb vocal, warm, dynamic, dark, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 84 BPM, D minor",
+  "description": "Produce a downtempo / trip-hop track at 84 BPM in D minor. Limping broken lo-fi beat, brooding sub bass, dusty filtered sample, ethereal reverb vocal. Mix: warm, dynamic, dark, slow nod. Feel: slow and heavy, a slow nod; flavour of dark coffee and smoke; atmosphere of rain and old film.",
+  "senses": {
+   "sight": "moody cinematic shadow",
+   "hearing": "limping broken lo-fi beat, brooding sub bass, dusty filtered sample, ethereal reverb vocal",
+   "taste": "dark coffee and smoke",
+   "smell": "rain and old film",
+   "touch": "slow and heavy, a slow nod"
+  },
+  "song": {
+   "bpm": 84,
+   "key": "D",
+   "scale": "minor",
+   "drums": "boombap",
+   "swing": 0.25
+  }
+ },
+ {
+  "n": 43,
+  "genre": "Contemporary Christian",
+  "style": "contemporary christian, rhythmic acoustic guitar, wide warm pad, dynamic live drums, clear emotional vocal, bright, dynamic, uplifting, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 70 BPM, D major",
+  "description": "Produce a contemporary christian track at 70 BPM in D major. Rhythmic acoustic guitar, wide warm pad, dynamic live drums, clear emotional vocal. Mix: bright, dynamic, uplifting, warm. Feel: warm and lifting; flavour of bread and honey; atmosphere of clean air and candle.",
+  "senses": {
+   "sight": "bright hopeful light",
+   "hearing": "rhythmic acoustic guitar, wide warm pad, dynamic live drums, clear emotional vocal",
+   "taste": "bread and honey",
+   "smell": "clean air and candle",
+   "touch": "warm and lifting"
+  },
+  "song": {
+   "bpm": 70,
+   "key": "D",
+   "scale": "major",
+   "drums": "rock",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 44,
+  "genre": "Worship",
+  "style": "worship, soft building piano, swelling pad, drums entering late, intimate reverb vocal, dynamic, wide, building, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 90 BPM, D major",
+  "description": "Produce a worship track at 90 BPM in D major. Soft building piano, swelling pad, drums entering late, intimate reverb vocal, large room. Mix: dynamic, wide, building, intimate. Feel: build and release, kneel then rise; flavour of water and bread, presence; atmosphere of incense and wood.",
+  "senses": {
+   "sight": "intimate communal candles",
+   "hearing": "soft building piano, swelling pad, drums entering late, intimate reverb vocal, large room",
+   "taste": "water and bread, presence",
+   "smell": "incense and wood",
+   "touch": "build and release, kneel then rise"
+  },
+  "song": {
+   "bpm": 90,
+   "key": "D",
+   "scale": "major",
+   "drums": "ballad",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 45,
+  "genre": "Gospel (Traditional)",
+  "style": "gospel (traditional), humming Leslie Hammond, surrounding choir, driving live drums, call-and-response, loud, wide, full, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 91 BPM, D major",
+  "description": "Produce a gospel (traditional) track at 91 BPM in D major. Humming Leslie Hammond, surrounding choir, driving live drums, call-and-response. Mix: loud, wide, full, moving, joyful. Feel: full and moving, clapping and swaying; flavour of a feast, praise; atmosphere of Sunday dinner and perfume.",
+  "senses": {
+   "sight": "joyful vibrant celebration",
+   "hearing": "humming Leslie Hammond, surrounding choir, driving live drums, call-and-response",
+   "taste": "a feast, praise",
+   "smell": "Sunday dinner and perfume",
+   "touch": "full and moving, clapping and swaying"
+  },
+  "song": {
+   "bpm": 91,
+   "key": "D",
+   "scale": "major",
+   "drums": "rock",
+   "swing": 0.3
+  }
+ },
+ {
+  "n": 46,
+  "genre": "Christian Rock",
+  "style": "christian rock, overdriven rhythmic guitar, punchy live drums, driving bass, soaring anthemic chorus, loud, bright, driving, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 133 BPM, D major",
+  "description": "Produce a christian rock track at 133 BPM in D major. Overdriven rhythmic guitar, punchy live drums, driving bass, soaring anthemic chorus. Mix: loud, bright, driving, anthemic. Feel: drive and lift, jumping; flavour of energy and hope; atmosphere of stage smoke and sweat.",
+  "senses": {
+   "sight": "energetic stage lights",
+   "hearing": "overdriven rhythmic guitar, punchy live drums, driving bass, soaring anthemic chorus",
+   "taste": "energy and hope",
+   "smell": "stage smoke and sweat",
+   "touch": "drive and lift, jumping"
+  },
+  "song": {
+   "bpm": 133,
+   "key": "D",
+   "scale": "major",
+   "drums": "rock",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 47,
+  "genre": "Smooth Jazz",
+  "style": "smooth jazz, warm singing sax, chorus electric piano, smooth round bass, soft brushes, warm, dynamic, polished, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 86 BPM, D dorian",
+  "description": "Produce a smooth jazz track at 86 BPM in D dorian. Warm singing sax, chorus electric piano, smooth round bass, soft brushes. Mix: warm, dynamic, polished, relaxed. Feel: smooth and warm, relaxed; flavour of red wine and chocolate; atmosphere of cigar and perfume.",
+  "senses": {
+   "sight": "soft elegant evening",
+   "hearing": "warm singing sax, chorus electric piano, smooth round bass, soft brushes",
+   "taste": "red wine and chocolate",
+   "smell": "cigar and perfume",
+   "touch": "smooth and warm, relaxed"
+  },
+  "song": {
+   "bpm": 86,
+   "key": "D",
+   "scale": "dorian",
+   "drums": "ballad",
+   "swing": 0.2
+  }
+ },
+ {
+  "n": 48,
+  "genre": "Traditional Jazz",
+  "style": "traditional jazz, piano comping, walking upright bass, brushes, horns, dynamic, warm, natural, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 104 BPM, D dorian",
+  "description": "Produce a traditional jazz track at 104 BPM in D dorian. Piano comping, walking upright bass, brushes, horns, live room. Mix: dynamic, warm, natural, spontaneous. Feel: swing and interplay, finger snaps; flavour of whiskey and smoke, improvisation; atmosphere of tobacco and old wood.",
+  "senses": {
+   "sight": "vintage smoky film noir",
+   "hearing": "piano comping, walking upright bass, brushes, horns, live room",
+   "taste": "whiskey and smoke, improvisation",
+   "smell": "tobacco and old wood",
+   "touch": "swing and interplay, finger snaps"
+  },
+  "song": {
+   "bpm": 104,
+   "key": "D",
+   "scale": "dorian",
+   "drums": "jazz",
+   "swing": 0.6
+  }
+ },
+ {
+  "n": 49,
+  "genre": "Big Band",
+  "style": "big band, bright brass section, swinging drums, walking upright bass, call-and-response shout chorus, dynamic, wide, powerful, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 171 BPM, D mixolydian",
+  "description": "Produce a big band track at 171 BPM in D mixolydian. Bright brass section, swinging drums, walking upright bass, call-and-response shout chorus. Mix: dynamic, wide, powerful, celebratory. Feel: power and swing, dancing; flavour of champagne and brass; atmosphere of stage dust and perfume.",
+  "senses": {
+   "sight": "grand theatrical vintage",
+   "hearing": "bright brass section, swinging drums, walking upright bass, call-and-response shout chorus",
+   "taste": "champagne and brass",
+   "smell": "stage dust and perfume",
+   "touch": "power and swing, dancing"
+  },
+  "song": {
+   "bpm": 171,
+   "key": "D",
+   "scale": "mixolydian",
+   "drums": "jazz",
+   "swing": 0.55
+  }
+ },
+ {
+  "n": 50,
+  "genre": "Classical / Orchestral",
+  "style": "classical, orchestral, strings, woodwinds, brass, timpani, dynamic, wide, natural, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 108 BPM, D minor",
+  "description": "Produce a classical / orchestral track at 108 BPM in D minor. Strings, woodwinds, brass, timpani, natural concert-hall reverb, through-composed. Mix: dynamic, wide, natural, vast. Feel: vast and dynamic, the body stills; flavour of water and stone, depth; atmosphere of old paper and wood.",
+  "senses": {
+   "sight": "grand formal timeless",
+   "hearing": "strings, woodwinds, brass, timpani, natural concert-hall reverb, through-composed",
+   "taste": "water and stone, depth",
+   "smell": "old paper and wood",
+   "touch": "vast and dynamic, the body stills"
+  },
+  "song": {
+   "bpm": 108,
+   "key": "D",
+   "scale": "minor",
+   "drums": "none",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 51,
+  "genre": "New Age",
+  "style": "new age, soft rippling piano, wide surrounding pad, long hall reverb, no drums, quiet, dynamic, spacious, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 65 BPM, D major",
+  "description": "Produce a new age track at 65 BPM in D major. Soft rippling piano, wide surrounding pad, long hall reverb, no drums, meditative. Mix: quiet, dynamic, spacious, peaceful. Feel: float and dissolve, breathing; flavour of spring water, calm; atmosphere of rain and flowers.",
+  "senses": {
+   "sight": "soft ethereal mist",
+   "hearing": "soft rippling piano, wide surrounding pad, long hall reverb, no drums, meditative",
+   "taste": "spring water, calm",
+   "smell": "rain and flowers",
+   "touch": "float and dissolve, breathing"
+  },
+  "song": {
+   "bpm": 65,
+   "key": "D",
+   "scale": "major",
+   "drums": "none",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 52,
+  "genre": "Reggae",
+  "style": "reggae, dominant melodic bass, one-drop drums, off-beat skank guitar, spring dub reverb, warm, bass-heavy, deep, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 79 BPM, D minor",
+  "description": "Produce a reggae track at 79 BPM in D minor. Dominant melodic bass, one-drop drums, off-beat skank guitar, spring dub reverb. Mix: warm, bass-heavy, deep, swaying. Feel: deep and swaying; flavour of rum and fruit; atmosphere of tropical flowers and smoke.",
+  "senses": {
+   "sight": "warm natural green and gold",
+   "hearing": "dominant melodic bass, one-drop drums, off-beat skank guitar, spring dub reverb",
+   "taste": "rum and fruit",
+   "smell": "tropical flowers and smoke",
+   "touch": "deep and swaying"
+  },
+  "song": {
+   "bpm": 79,
+   "key": "D",
+   "scale": "minor",
+   "drums": "onedrop",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 53,
+  "genre": "Ska",
+  "style": "ska, bright upstroke guitar, punchy horn section, fast tight drums, walking bass, bright, dynamic, fast, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 161 BPM, D major",
+  "description": "Produce a ska track at 161 BPM in D major. Bright upstroke guitar, punchy horn section, fast tight drums, walking bass. Mix: bright, dynamic, fast, energetic. Feel: fast and skanking; flavour of lemonade and spice; atmosphere of sweat and brass.",
+  "senses": {
+   "sight": "playful retro checkerboard",
+   "hearing": "bright upstroke guitar, punchy horn section, fast tight drums, walking bass",
+   "taste": "lemonade and spice",
+   "smell": "sweat and brass",
+   "touch": "fast and skanking"
+  },
+  "song": {
+   "bpm": 161,
+   "key": "D",
+   "scale": "major",
+   "drums": "ska",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 54,
+  "genre": "Afrobeat / Afrobeats",
+  "style": "afrobeat, afrobeats, interlocking polyrhythmic percussion, melodic warm bass, bright synth pluck, layered melodic vocal, warm, dynamic, polyrhythmic, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 106 BPM, D dorian",
+  "description": "Produce a afrobeat / afrobeats track at 106 BPM in D dorian. Interlocking polyrhythmic percussion, melodic warm bass, bright synth pluck, layered melodic vocal. Mix: warm, dynamic, polyrhythmic, communal. Feel: poly and groove, many rhythms at once; flavour of palm wine and pepper; atmosphere of tropical heat and dust.",
+  "senses": {
+   "sight": "colourful patterns, communal",
+   "hearing": "interlocking polyrhythmic percussion, melodic warm bass, bright synth pluck, layered melodic vocal",
+   "taste": "palm wine and pepper",
+   "smell": "tropical heat and dust",
+   "touch": "poly and groove, many rhythms at once"
+  },
+  "song": {
+   "bpm": 106,
+   "key": "D",
+   "scale": "dorian",
+   "drums": "afro",
+   "swing": 0.1
+  }
+ },
+ {
+  "n": 55,
+  "genre": "K-Pop",
+  "style": "k pop, maximalist hybrid production, tight programmed drums, varied bright synths, layered processed vocal, loud, bright, dense, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 109 BPM, D minor",
+  "description": "Produce a k-pop track at 109 BPM in D minor. Maximalist hybrid production, tight programmed drums, varied bright synths, layered processed vocal, drop structure. Mix: loud, bright, dense, precise. Feel: precise and explosive; flavour of candy and spice, spectacle; atmosphere of perfume and stage smoke.",
+  "senses": {
+   "sight": "polished colourful maximalism",
+   "hearing": "maximalist hybrid production, tight programmed drums, varied bright synths, layered processed vocal, drop structure",
+   "taste": "candy and spice, spectacle",
+   "smell": "perfume and stage smoke",
+   "touch": "precise and explosive"
+  },
+  "song": {
+   "bpm": 109,
+   "key": "D",
+   "scale": "minor",
+   "drums": "four",
+   "swing": 0.0
+  }
+ },
+ {
+  "n": 56,
+  "genre": "Soundtrack / Cinematic",
+  "style": "soundtrack, cinematic, soaring strings, proclaiming brass, hitting percussion, hybrid synth, dynamic, wide, deep, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 100 BPM, D minor",
+  "description": "Produce a soundtrack / cinematic track at 100 BPM in D minor. Soaring strings, proclaiming brass, hitting percussion, hybrid synth, narrative dynamic arrangement. Mix: dynamic, wide, deep, sweeping contrast. Feel: sweep and impact, feeling the story; flavour of salt and honey, sweeping; atmosphere of popcorn and rain, a theatre.",
+  "senses": {
+   "sight": "vast emotional visual story",
+   "hearing": "soaring strings, proclaiming brass, hitting percussion, hybrid synth, narrative dynamic arrangement",
+   "taste": "salt and honey, sweeping",
+   "smell": "popcorn and rain, a theatre",
+   "touch": "sweep and impact, feeling the story"
+  },
+  "song": {
+   "bpm": 100,
+   "key": "D",
+   "scale": "minor",
+   "drums": "none",
+   "swing": 0.0
+  }
+ }
+]

@@ -1,0 +1,106 @@
+{
+  "preset": {
+    "name": "Resonant Drone",
+    "panel": {
+      "Osc1 Wave": "square",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.6,
+      "Filter Cutoff": 700,
+      "Filter Resonance": 0.7,
+      "Env Attack": 1.5,
+      "Env Sustain": 1.0,
+      "Env Release": 2.5,
+      "Reverb Amount": 0.4
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.4
+      ]
+    ]
+  },
+  "profile": {
+    "character": "drone",
+    "envelope": "padded",
+    "wave": "square",
+    "era": "analog",
+    "cutoff": 700,
+    "resonance": 0.7,
+    "attack": 1.5,
+    "release": 2.5,
+    "reverb": 0.4,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "New Age #1",
+      "style": "new age, soft rippling piano, wide surrounding pad, long hall reverb, no drums, quiet, dynamic, spacious, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 65 BPM, D major",
+      "description": "Produce a new age track at 65 BPM in D major. Soft rippling piano, wide surrounding pad, long hall reverb, no drums, meditative. Mix: quiet, dynamic, spacious, peaceful. Feel: float and dissolve, breathing; flavour of spring water, calm; atmosphere of rain and flowers.",
+      "source_preset": "Resonant Drone",
+      "profile": {
+        "character": "drone",
+        "envelope": "padded",
+        "wave": "square",
+        "era": "analog",
+        "cutoff": 700,
+        "resonance": 0.7,
+        "attack": 1.5,
+        "release": 2.5,
+        "reverb": 0.4,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 51,
+        "name": "New Age",
+        "category": "Jazz / Classical / Other",
+        "slug": "new-age"
+      },
+      "senses": {
+        "sight": "soft ethereal mist",
+        "hearing": "soft rippling piano, wide surrounding pad, long hall reverb, no drums, meditative",
+        "taste": "spring water, calm",
+        "smell": "rain and flowers",
+        "touch": "float and dissolve, breathing"
+      },
+      "reference_artists": [
+        "Enya",
+        "Kitaro",
+        "Vangelis"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 65,
+        "key": "D",
+        "scale": "major",
+        "drums": "none",
+        "swing": 0.0,
+        "programs": [
+          88,
+          38,
+          0
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

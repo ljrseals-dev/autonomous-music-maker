@@ -27,7 +27,8 @@ ROLES = {  # track name -> (preset, gain)
     "Bass": (PRESETS["Killer Bass"], 0.9),
     "Lead": (PRESETS["Novelty Lead"], 0.7),
 }
-DRUM_MAP = {36: (KICK, 1.0, 36), 38: (SNARE, 0.7, 60), 42: (HAT, 0.35, 60), 46: (HAT, 0.45, 60)}
+DRUM_MAP = {36: (KICK, 1.0, 36), 37: (SNARE, 0.4, 60), 38: (SNARE, 0.7, 60), 39: (SNARE, 0.55, 60),
+            42: (HAT, 0.35, 60), 46: (HAT, 0.45, 60), 51: (HAT, 0.3, 60)}
 
 
 def _place(out, chunk, start):

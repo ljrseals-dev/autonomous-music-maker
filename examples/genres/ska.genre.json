@@ -1,0 +1,97 @@
+{
+  "preset": {
+    "name": "Novelty Lead",
+    "panel": {
+      "Osc1 Wave": "sine",
+      "LFO Rate": 6.0,
+      "Mod Wheel": 0.6,
+      "Filter Cutoff": 5000,
+      "Env Attack": 0.05,
+      "Env Release": 0.4
+    },
+    "matrix": []
+  },
+  "profile": {
+    "character": "theremin",
+    "envelope": "sustained",
+    "wave": "sine",
+    "era": "analog",
+    "cutoff": 5000,
+    "resonance": 0.2,
+    "attack": 0.05,
+    "release": 0.4,
+    "reverb": 0.0,
+    "lfo_rate": 6.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Ska #1",
+      "style": "ska, bright upstroke guitar, punchy horn section, fast tight drums, walking bass, bright, dynamic, fast, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 161 BPM, D major",
+      "description": "Produce a ska track at 161 BPM in D major. Bright upstroke guitar, punchy horn section, fast tight drums, walking bass. Mix: bright, dynamic, fast, energetic. Feel: fast and skanking; flavour of lemonade and spice; atmosphere of sweat and brass.",
+      "source_preset": "Novelty Lead",
+      "profile": {
+        "character": "theremin",
+        "envelope": "sustained",
+        "wave": "sine",
+        "era": "analog",
+        "cutoff": 5000,
+        "resonance": 0.2,
+        "attack": 0.05,
+        "release": 0.4,
+        "reverb": 0.0,
+        "lfo_rate": 6.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 53,
+        "name": "Ska",
+        "category": "Jazz / Classical / Other",
+        "slug": "ska"
+      },
+      "senses": {
+        "sight": "playful retro checkerboard",
+        "hearing": "bright upstroke guitar, punchy horn section, fast tight drums, walking bass",
+        "taste": "lemonade and spice",
+        "smell": "sweat and brass",
+        "touch": "fast and skanking"
+      },
+      "reference_artists": [
+        "The Skatalites",
+        "Madness",
+        "The Specials"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 161,
+        "key": "D",
+        "scale": "major",
+        "drums": "ska",
+        "swing": 0.0,
+        "programs": [
+          61,
+          33,
+          56
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

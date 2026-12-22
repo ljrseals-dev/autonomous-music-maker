@@ -1,0 +1,106 @@
+{
+  "preset": {
+    "name": "Resonant Drone",
+    "panel": {
+      "Osc1 Wave": "square",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.6,
+      "Filter Cutoff": 700,
+      "Filter Resonance": 0.7,
+      "Env Attack": 1.5,
+      "Env Sustain": 1.0,
+      "Env Release": 2.5,
+      "Reverb Amount": 0.4
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.4
+      ]
+    ]
+  },
+  "profile": {
+    "character": "drone",
+    "envelope": "padded",
+    "wave": "square",
+    "era": "analog",
+    "cutoff": 700,
+    "resonance": 0.7,
+    "attack": 1.5,
+    "release": 2.5,
+    "reverb": 0.4,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Outlaw Country #1",
+      "style": "outlaw country, Telecaster clean to slight crunch, walking bass, loose live drums, raw no-effects vocal, loose, driving, live and raw, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 112 BPM, D mixolydian",
+      "description": "Produce a outlaw country track at 112 BPM in D mixolydian. Telecaster clean to slight crunch, walking bass, loose live drums, raw no-effects vocal. Mix: loose, driving, live and raw. Feel: loose and driving, swaying; flavour of cheap whiskey and smoke; atmosphere of tobacco and sweat.",
+      "source_preset": "Resonant Drone",
+      "profile": {
+        "character": "drone",
+        "envelope": "padded",
+        "wave": "square",
+        "era": "analog",
+        "cutoff": 700,
+        "resonance": 0.7,
+        "attack": 1.5,
+        "release": 2.5,
+        "reverb": 0.4,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 28,
+        "name": "Outlaw Country",
+        "category": "Country",
+        "slug": "outlaw-country"
+      },
+      "senses": {
+        "sight": "rough independent rebel",
+        "hearing": "Telecaster clean to slight crunch, walking bass, loose live drums, raw no-effects vocal",
+        "taste": "cheap whiskey and smoke",
+        "smell": "tobacco and sweat",
+        "touch": "loose and driving, swaying"
+      },
+      "reference_artists": [
+        "Johnny Cash",
+        "Waylon Jennings",
+        "Willie Nelson"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 112,
+        "key": "D",
+        "scale": "mixolydian",
+        "drums": "rock",
+        "swing": 0.3,
+        "programs": [
+          16,
+          32,
+          27
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

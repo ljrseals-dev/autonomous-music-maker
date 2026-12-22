@@ -14,6 +14,7 @@ import math
 import random
 import struct
 
+import genres
 import markov
 import styles
 import gm_helpers as gm
@@ -51,6 +52,34 @@ def adaptive_form(bpm):
         form.append((kind, bars))
     return form
 
+
+# Data-driven drum patterns: instrument -> [(step 0..15, probability)]
+# GM drums: 36 kick, 37 rim, 38 snare, 39 clap, 42 closed hat, 46 open hat, 51 ride
+_E8 = [(i, 1.0) for i in range(0, 16, 2)]
+_E16 = [(i, 1.0) for i in range(16)]
+DRUM_PATTERNS = {
+    "rock":      dict(k=[(0, 1), (8, 1), (10, .5)], s=[(4, 1), (12, 1)], h=_E8),
+    "ballad":    dict(k=[(0, 1), (10, .5)], s=[(12, 1)], h=[(i, 1.0) for i in range(0, 16, 4)]),
+    "fourfloor": dict(k=[(0, 1), (4, 1), (8, 1), (12, 1)], c=[(4, 1), (12, 1)],
+                      o=[(2, 1), (6, 1), (10, 1), (14, 1)], h=[(i, .5) for i in range(1, 16, 2)]),
+    "boombap":   dict(k=[(0, 1), (6, .7), (10, .7)], s=[(4, 1), (12, 1)], h=_E8),
+    "rnb":       dict(k=[(0, 1), (7, .5), (10, .8)], c=[(4, 1), (12, 1)], h=_E8),
+    "trap":      dict(k=[(0, 1), (7, .5), (10, .6)], s=[(8, 1)], h=[(i, .85) for i in range(16)]),
+    "halftime":  dict(k=[(0, 1), (10, .4)], s=[(8, 1)], h=_E8),
+    "dembow":    dict(k=[(0, 1), (4, 1), (8, 1), (12, 1)], r=[(3, 1), (6, 1), (11, 1), (14, 1)], h=_E8),
+    "onedrop":   dict(k=[(8, 1)], r=[(8, 1)], h=_E8),
+    "breakbeat": dict(k=[(0, 1), (10, 1)], s=[(4, 1), (12, 1), (7, .4), (15, .4)], h=_E8),
+    "jazz":      dict(k=[(0, .5)], s=[(10, .3)], d=[(0, 1), (4, 1), (6, 1), (8, 1), (12, 1), (14, 1)]),
+    "clave":     dict(k=[(0, 1), (8, 1)], s=[(4, .6), (12, .6)], h=[(0, 1), (3, 1), (6, 1), (10, 1), (12, 1)]),
+    "metal":     dict(k=[(i, 1) for i in range(0, 16, 2)] + [(i, .6) for i in range(1, 16, 2)],
+                      s=[(4, 1), (12, 1)], h=_E8),
+    "ska":       dict(k=[(0, 1), (8, 1)], s=[(4, 1), (12, 1)], h=[(2, 1), (6, 1), (10, 1), (14, 1)]),
+    "funk":      dict(k=[(0, 1), (3, .5), (10, 1)], s=[(4, 1), (12, 1), (7, .3), (15, .3)], h=_E16),
+    "afro":      dict(k=[(0, 1), (7, .5), (10, .8)], s=[(4, .8), (12, .8)], h=_E8 + [(3, .6), (11, .6)]),
+    "sparse":    dict(k=[(0, 1)], h=[(2, .8), (6, .8), (10, .8), (14, .8)]),
+}
+_INST = {"k": (36, 108), "s": (38, 98), "c": (39, 92), "r": (37, 84), "h": (42, 56), "o": (46, 70), "d": (51, 62)}
+NO_FILL = {"jazz", "onedrop", "sparse", "ballad"}
 
 # per-section settings: lead note density, drums on, bass on, hat pattern
 SECTION = {
@@ -111,10 +140,11 @@ def write_midi(path, tracks):
 # ---------------------------------------------------------------- composer
 class Composer:
     def __init__(self, seed, scale, bpm, root, form, hook=True, swing=0.0,
-                 drums="four", lead_scale=1.0):
+                 drums="four", lead_scale=1.0, programs=None):
         self.seed, self.scale_name, self.bpm = seed, scale, bpm
         self.swing = swing
         self.drum_style, self.lead_scale = drums, lead_scale
+        self.programs = programs
         self._pad = None
         self.scale = SCALES[scale]
         self.root = root
@@ -145,9 +175,11 @@ class Composer:
         tempo = Track("Tempo", 0)
         tempo.meta(0, b"\xff\x51\x03" + struct.pack(">I", 60_000_000 // self.bpm)[1:])
         tempo.meta(0, b"\xff\x58\x04\x04\x02\x18\x08")
-        pads = Track("Pads", 1, 89)
-        bass = Track("Bass", 2, 38)
-        lead = Track("Lead", 3, r.choice([80, 81, 73, 4]))
+        lead_default = r.choice([80, 81, 73, 4])
+        pp, bp, lp = self.programs if self.programs else (89, 38, lead_default)
+        pads = Track("Pads", 1, pp)
+        bass = Track("Bass", 2, bp)
+        lead = Track("Lead", 3, lp)
         drums = Track("Drums", 9)
         self.log = []
 
@@ -201,7 +233,8 @@ class Composer:
                 if cfg["drums"]:
                     self._drums_bar(drums, t0, kind, b, nbars)
                 bar_no += 1
-        return [tempo, pads, bass, lead, drums]
+        self.tracks = [tempo, pads, bass, lead, drums]
+        return self.tracks
 
     # melody: degrees from melodic chain, durations from rhythmic chain
     def _lead_bar(self, lead, t0, tones, cfg, phrase_end, kind, b, v):
@@ -265,26 +298,22 @@ class Composer:
             pos += d
 
     def _alt_drums(self, drums, t0, kind, b, nbars):
-        """boombap: swung kick/snare/8th hats. sparse: kick on 1 and a soft hat pulse."""
+        """Play DRUM_PATTERNS[self.drum_style]; chorus louder, fill on a section's last bar."""
+        pat = DRUM_PATTERNS.get(self.drum_style)
+        if pat is None:  # "none" or unknown
+            return
         r = self.rng_d
+        loud = {"chorus": 1.1, "verse": 0.92, "bridge": 0.85}.get(kind, 0.9)
         for i in range(16):
             t = (t0 + i * SIXTEENTH + r.randint(-8, 8)
                  + gm.swing_offset(i, self.swing, SIXTEENTH))
-            if self.drum_style == "boombap":
-                if i == 0 or (i in (6, 10) and r.random() < 0.7):
-                    drums.note(t, SIXTEENTH, 36, 108 + r.randint(0, 14))
-                if i in (4, 12):
-                    drums.note(t, SIXTEENTH, 38, 96 + r.randint(0, 14))
-                if i % 2 == 0:
-                    drums.note(t, SIXTEENTH, 46 if (i == 14 and kind == "chorus") else 42,
-                               (68 if kind == "chorus" else 52) + r.randint(0, 18))
-                if b == nbars - 1 and i >= 14:
-                    drums.note(t, SIXTEENTH, 38, 70 + r.randint(0, 20))
-            else:  # sparse
-                if i == 0:
-                    drums.note(t, SIXTEENTH, 36, 90 + r.randint(0, 10))
-                if i % 4 == 2:
-                    drums.note(t, SIXTEENTH, 42, 40 + r.randint(0, 12))
+            for key, steps in pat.items():
+                note, base = _INST[key]
+                for step, prob in steps:
+                    if step == i and (prob >= 1 or r.random() < prob):
+                        drums.note(t, SIXTEENTH, note, (base + r.randint(0, 14)) * loud * (0.8 if key == "h" and i % 4 else 1))
+            if b == nbars - 1 and i >= 14 and self.drum_style not in NO_FILL:
+                drums.note(t, SIXTEENTH, 38, 70 + r.randint(0, 20))
 
     def _drums_bar(self, drums, t0, kind, b, nbars):
         r = self.rng_d
@@ -311,7 +340,9 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Autonomous MIDI music maker")
     ap.add_argument("-o", "--out", default="song.mid")
     ap.add_argument("-s", "--seed", type=int)
-    ap.add_argument("--form", choices=[*FORMS, "adaptive"], default="song")
+    ap.add_argument("--form", choices=[*FORMS, "adaptive"], default=None)
+    ap.add_argument("--genre", help="one of the 56 genres: name, alias or number 1-56 (see --list-genres)")
+    ap.add_argument("--list-genres", action="store_true", help="print the 56-genre catalog and exit")
     ap.add_argument("--swing", type=float, default=None, help="0 straight .. 1 heavy; 0.5 = triplet feel")
     ap.add_argument("--render", action="store_true", help="also render a WAV with the Killer synth")
     ap.add_argument("--prompt", nargs="?", const="Drift Pad", metavar="PRESET",
@@ -324,28 +355,46 @@ def main(argv=None):
     ap.add_argument("--analyze", action="store_true", help="print chain statistics")
     ap.add_argument("--chords", action="store_true", help="print the chord chart")
     a = ap.parse_args(argv)
+    if a.list_genres:
+        for g in genres.GENRES:
+            print(f"{g.n:2d}  {g.name:26s} {g.bpm[0]:3d}-{g.bpm[1]:3d} BPM  {g.mode:10s} {g.drums:9s} {g.category}")
+        return None
+    g = None
+    if a.genre:
+        g = genres.find(a.genre)
+        if g is None:
+            ap.error(f"unknown genre {a.genre!r}; try --list-genres")
     seed = a.seed if a.seed is not None else random.randrange(10**6)
     pr = random.Random(seed)
     sp = styles.parse_style(a.style) if a.style else {}
-    scale = a.scale or sp.get("scale") or pr.choice(list(SCALES))
-    bpm = a.bpm or sp.get("bpm") or pr.choice([84, 92, 100, 110, 120])
-    swing = a.swing if a.swing is not None else sp.get("swing", 0.0)
+    gs = genres.settings(g, seed) if g else {}
+    scale = a.scale or gs.get("scale") or sp.get("scale") or pr.choice(list(SCALES))
+    bpm = a.bpm or gs.get("bpm") or sp.get("bpm") or pr.choice([84, 92, 100, 110, 120])
+    swing = a.swing if a.swing is not None else gs.get("swing", sp.get("swing", 0.0))
+    form = a.form or gs.get("form") or "song"
     root = a.root if a.root is not None else pr.choice([48, 50, 52, 53])
-    c = Composer(seed, scale, bpm, root, a.form, hook=not a.no_hook, swing=swing,
-                 drums=sp.get("drums", "four"), lead_scale=sp.get("lead_scale", 1.0))
+    c = Composer(seed, scale, bpm, root, form, hook=not a.no_hook, swing=swing,
+                 drums=gs.get("drums") or sp.get("drums", "four"),
+                 lead_scale=gs.get("lead_scale", sp.get("lead_scale", 1.0)),
+                 programs=gs.get("programs"))
     tracks = c.compose()
     write_midi(a.out, tracks)
     base = a.out[:-4] if a.out.lower().endswith(".mid") else a.out
     bars = sum(n for _, n in c.form)
-    print(f"seed={seed} scale={scale} bpm={bpm} root={root} form={a.form} "
+    print((f"[{g.n}. {g.name}] " if g else "") + f"seed={seed} scale={scale} bpm={bpm} root={root} form={form} "
           f"bars={bars} -> {a.out}")
     if a.render or a.prompt:
         import killer_render
         if a.render:
             print("rendered", killer_render.write_wav(base + ".wav", tracks, bpm, seed))
         if a.prompt:
-            pr = killer_render.song_prompt(c, sp.get("killer_preset", a.prompt) if a.style else a.prompt,
-                                           tags=sp.get("tags"))
+            if g:
+                import heart_bridge  # genre + Killer heart prompt
+                from killer_presets import PRESETS
+                pr = heart_bridge.genre_prompt(g, c, PRESETS[g.preset], seed)
+            else:
+                pr = killer_render.song_prompt(c, sp.get("killer_preset", a.prompt) if a.style else a.prompt,
+                                               tags=sp.get("tags"))
             print("prompt  ", killer_render.write_prompt(base, pr))
             print("style:", pr["style"])
     if a.chords:

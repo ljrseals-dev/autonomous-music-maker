@@ -1,0 +1,106 @@
+{
+  "preset": {
+    "name": "Resonant Drone",
+    "panel": {
+      "Osc1 Wave": "square",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.6,
+      "Filter Cutoff": 700,
+      "Filter Resonance": 0.7,
+      "Env Attack": 1.5,
+      "Env Sustain": 1.0,
+      "Env Release": 2.5,
+      "Reverb Amount": 0.4
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.4
+      ]
+    ]
+  },
+  "profile": {
+    "character": "drone",
+    "envelope": "padded",
+    "wave": "square",
+    "era": "analog",
+    "cutoff": 700,
+    "resonance": 0.7,
+    "attack": 1.5,
+    "release": 2.5,
+    "reverb": 0.4,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Ambient #1",
+      "style": "ambient, long evolving pads, field-recording and noise textures, long hall reverb, no drums, quiet, dynamic, spacious, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 63 BPM, D dorian",
+      "description": "Produce a ambient track at 63 BPM in D dorian. Long evolving pads, field-recording and noise textures, long hall reverb, no drums. Mix: quiet, dynamic, spacious, weightless. Feel: float and dissolve, the body stills; flavour of water and air, timeless; atmosphere of rain and stone.",
+      "source_preset": "Resonant Drone",
+      "profile": {
+        "character": "drone",
+        "envelope": "padded",
+        "wave": "square",
+        "era": "analog",
+        "cutoff": 700,
+        "resonance": 0.7,
+        "attack": 1.5,
+        "release": 2.5,
+        "reverb": 0.4,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 41,
+        "name": "Ambient",
+        "category": "Dance / Electronic",
+        "slug": "ambient"
+      },
+      "senses": {
+        "sight": "vast soft landscape",
+        "hearing": "long evolving pads, field-recording and noise textures, long hall reverb, no drums",
+        "taste": "water and air, timeless",
+        "smell": "rain and stone",
+        "touch": "float and dissolve, the body stills"
+      },
+      "reference_artists": [
+        "Brian Eno",
+        "Stars of the Lid",
+        "Harold Budd"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 63,
+        "key": "D",
+        "scale": "dorian",
+        "drums": "none",
+        "swing": 0.0,
+        "programs": [
+          94,
+          38,
+          99
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

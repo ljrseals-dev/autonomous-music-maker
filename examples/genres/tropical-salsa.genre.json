@@ -1,0 +1,97 @@
+{
+  "preset": {
+    "name": "Novelty Lead",
+    "panel": {
+      "Osc1 Wave": "sine",
+      "LFO Rate": 6.0,
+      "Mod Wheel": 0.6,
+      "Filter Cutoff": 5000,
+      "Env Attack": 0.05,
+      "Env Release": 0.4
+    },
+    "matrix": []
+  },
+  "profile": {
+    "character": "theremin",
+    "envelope": "sustained",
+    "wave": "sine",
+    "era": "analog",
+    "cutoff": 5000,
+    "resonance": 0.2,
+    "attack": 0.05,
+    "release": 0.4,
+    "reverb": 0.0,
+    "lfo_rate": 6.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Tropical Salsa #1",
+      "style": "tropical, salsa, driving piano montuno, punchy brass, tight timbales and congas, call-and-response, loud, dynamic, tight, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 207 BPM, D minor",
+      "description": "Produce a tropical / salsa track at 207 BPM in D minor. Driving piano montuno, punchy brass, tight timbales and congas, call-and-response. Mix: loud, dynamic, tight, explosive. Feel: fast and locked, the body spins; flavour of rum and spice; atmosphere of sweat and tropical flowers.",
+      "source_preset": "Novelty Lead",
+      "profile": {
+        "character": "theremin",
+        "envelope": "sustained",
+        "wave": "sine",
+        "era": "analog",
+        "cutoff": 5000,
+        "resonance": 0.2,
+        "attack": 0.05,
+        "release": 0.4,
+        "reverb": 0.0,
+        "lfo_rate": 6.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 32,
+        "name": "Tropical / Salsa",
+        "category": "Latin",
+        "slug": "tropical-salsa"
+      },
+      "senses": {
+        "sight": "colourful communal heat",
+        "hearing": "driving piano montuno, punchy brass, tight timbales and congas, call-and-response",
+        "taste": "rum and spice",
+        "smell": "sweat and tropical flowers",
+        "touch": "fast and locked, the body spins"
+      },
+      "reference_artists": [
+        "Celia Cruz",
+        "Tito Puente",
+        "Marc Anthony"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 207,
+        "key": "D",
+        "scale": "minor",
+        "drums": "clave",
+        "swing": 0.0,
+        "programs": [
+          61,
+          33,
+          0
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

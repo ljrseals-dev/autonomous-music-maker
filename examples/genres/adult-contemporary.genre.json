@@ -1,0 +1,107 @@
+{
+  "preset": {
+    "name": "Drift Pad",
+    "panel": {
+      "Osc1 Wave": "saw",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.8,
+      "Osc2 Detune": 0.12,
+      "Filter Cutoff": 2400,
+      "Env Attack": 1.2,
+      "Env Release": 2.0,
+      "Env Sustain": 0.8,
+      "Reverb Amount": 0.5,
+      "Osc Drift": 0.02
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.2
+      ]
+    ]
+  },
+  "profile": {
+    "character": "pad",
+    "envelope": "padded",
+    "wave": "saw",
+    "era": "lo-fi analog",
+    "cutoff": 2400,
+    "resonance": 0.2,
+    "attack": 1.2,
+    "release": 2.0,
+    "reverb": 0.5,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Adult Contemporary #1",
+      "style": "adult contemporary, piano or electric piano, strings, soft brushes, warm plate reverb, warm, enveloping, wide bed, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 91 BPM, D major",
+      "description": "Produce a adult contemporary track at 91 BPM in D major. Piano or electric piano, strings, soft brushes, warm plate reverb. Mix: warm, enveloping, wide bed, dynamic master. Feel: blanket-warm low end, relaxed; flavour of hot tea with honey; atmosphere of candle wax and old books.",
+      "source_preset": "Drift Pad",
+      "profile": {
+        "character": "pad",
+        "envelope": "padded",
+        "wave": "saw",
+        "era": "lo-fi analog",
+        "cutoff": 2400,
+        "resonance": 0.2,
+        "attack": 1.2,
+        "release": 2.0,
+        "reverb": 0.5,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 5,
+        "name": "Adult Contemporary",
+        "category": "Pop",
+        "slug": "adult-contemporary"
+      },
+      "senses": {
+        "sight": "warm soft-focus",
+        "hearing": "piano or electric piano, strings, soft brushes, warm plate reverb",
+        "taste": "hot tea with honey",
+        "smell": "candle wax and old books",
+        "touch": "blanket-warm low end, relaxed"
+      },
+      "reference_artists": [
+        "Celine Dion",
+        "Norah Jones",
+        "Adele"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 91,
+        "key": "D",
+        "scale": "major",
+        "drums": "ballad",
+        "swing": 0.0,
+        "programs": [
+          48,
+          33,
+          4
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

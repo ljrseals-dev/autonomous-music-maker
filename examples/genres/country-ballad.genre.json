@@ -1,0 +1,107 @@
+{
+  "preset": {
+    "name": "Drift Pad",
+    "panel": {
+      "Osc1 Wave": "saw",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.8,
+      "Osc2 Detune": 0.12,
+      "Filter Cutoff": 2400,
+      "Env Attack": 1.2,
+      "Env Release": 2.0,
+      "Env Sustain": 0.8,
+      "Reverb Amount": 0.5,
+      "Osc Drift": 0.02
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.2
+      ]
+    ]
+  },
+  "profile": {
+    "character": "pad",
+    "envelope": "padded",
+    "wave": "saw",
+    "era": "lo-fi analog",
+    "cutoff": 2400,
+    "resonance": 0.2,
+    "attack": 1.2,
+    "release": 2.0,
+    "reverb": 0.5,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Country Ballad #1",
+      "style": "country ballad, soft piano, crying steel guitar, brushes or soft kit, intimate close vocal, soft, aching, dynamic, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 60 BPM, D major",
+      "description": "Produce a country ballad track at 60 BPM in D major. Soft piano, crying steel guitar, brushes or soft kit, intimate close vocal. Mix: soft, aching, dynamic, quiet. Feel: soft and aching, the body stills; flavour of whiskey and tears, bittersweet; atmosphere of rain and old photographs.",
+      "source_preset": "Drift Pad",
+      "profile": {
+        "character": "pad",
+        "envelope": "padded",
+        "wave": "saw",
+        "era": "lo-fi analog",
+        "cutoff": 2400,
+        "resonance": 0.2,
+        "attack": 1.2,
+        "release": 2.0,
+        "reverb": 0.5,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 27,
+        "name": "Country Ballad",
+        "category": "Country",
+        "slug": "country-ballad"
+      },
+      "senses": {
+        "sight": "soft intimate storytelling",
+        "hearing": "soft piano, crying steel guitar, brushes or soft kit, intimate close vocal",
+        "taste": "whiskey and tears, bittersweet",
+        "smell": "rain and old photographs",
+        "touch": "soft and aching, the body stills"
+      },
+      "reference_artists": [
+        "George Strait",
+        "Alan Jackson",
+        "Vince Gill"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 60,
+        "key": "D",
+        "scale": "major",
+        "drums": "ballad",
+        "swing": 0.0,
+        "programs": [
+          48,
+          32,
+          25
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "preset": {
+    "name": "Drift Pad",
+    "panel": {
+      "Osc1 Wave": "saw",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.8,
+      "Osc2 Detune": 0.12,
+      "Filter Cutoff": 2400,
+      "Env Attack": 1.2,
+      "Env Release": 2.0,
+      "Env Sustain": 0.8,
+      "Reverb Amount": 0.5,
+      "Osc Drift": 0.02
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.2
+      ]
+    ]
+  },
+  "profile": {
+    "character": "pad",
+    "envelope": "padded",
+    "wave": "saw",
+    "era": "lo-fi analog",
+    "cutoff": 2400,
+    "resonance": 0.2,
+    "attack": 1.2,
+    "release": 2.0,
+    "reverb": 0.5,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Progressive Rock #1",
+      "style": "progressive rock, vintage keys, Mellotron, flute, complex drums, wide, dynamic, architectural, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 133 BPM, D dorian",
+      "description": "Produce a progressive rock track at 133 BPM in D dorian. Vintage keys, Mellotron, flute, complex drums, through-composed long structure. Mix: wide, dynamic, architectural, each instrument distinct. Feel: shifting and demanding, for listening; flavour of spiced wine, acquired; atmosphere of old paper and incense.",
+      "source_preset": "Drift Pad",
+      "profile": {
+        "character": "pad",
+        "envelope": "padded",
+        "wave": "saw",
+        "era": "lo-fi analog",
+        "cutoff": 2400,
+        "resonance": 0.2,
+        "attack": 1.2,
+        "release": 2.0,
+        "reverb": 0.5,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 13,
+        "name": "Progressive Rock",
+        "category": "Rock / Alternative",
+        "slug": "progressive-rock"
+      },
+      "senses": {
+        "sight": "intricate surreal gatefold",
+        "hearing": "vintage keys, Mellotron, flute, complex drums, through-composed long structure",
+        "taste": "spiced wine, acquired",
+        "smell": "old paper and incense",
+        "touch": "shifting and demanding, for listening"
+      },
+      "reference_artists": [
+        "Yes",
+        "Genesis",
+        "King Crimson"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 133,
+        "key": "D",
+        "scale": "dorian",
+        "drums": "rock",
+        "swing": 0.0,
+        "programs": [
+          50,
+          33,
+          73
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

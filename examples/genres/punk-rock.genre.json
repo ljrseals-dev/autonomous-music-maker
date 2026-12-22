@@ -1,0 +1,105 @@
+{
+  "preset": {
+    "name": "Glitch",
+    "panel": {
+      "Osc1 Wave": "square",
+      "LFO Wave": "S&H",
+      "LFO Rate": 18.0,
+      "Filter Cutoff": 1500,
+      "Filter Resonance": 0.6,
+      "Env Attack": 0.005,
+      "Env Release": 0.15,
+      "Killer Mode": 1.0
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.9
+      ]
+    ]
+  },
+  "profile": {
+    "character": "glitch",
+    "envelope": "stabbing",
+    "wave": "square",
+    "era": "lo-fi analog",
+    "cutoff": 1500,
+    "resonance": 0.6,
+    "attack": 0.005,
+    "release": 0.15,
+    "reverb": 0.0,
+    "lfo_rate": 18.0,
+    "killer_mode": true
+  },
+  "prompts": [
+    {
+      "title": "Punk Rock #1",
+      "style": "punk rock, downstroked guitar, fast dry drums, picked bass, shouted vocal, raw, immediate, dry, 1970s, driving, bold, reedy, chiptune-like, dry and close, analog warmth, raw analog imperfection, 174 BPM, D major",
+      "description": "Produce a punk rock track at 174 BPM in D major. Downstroked guitar, fast dry drums, picked bass, shouted vocal, no polish. Mix: raw, immediate, dry, midrange-focused. Feel: fast sharp snap, pogoing; flavour of cheap beer and adrenaline; atmosphere of damp basement and marker fumes.",
+      "source_preset": "Glitch",
+      "profile": {
+        "character": "glitch",
+        "envelope": "stabbing",
+        "wave": "square",
+        "era": "lo-fi analog",
+        "cutoff": 1500,
+        "resonance": 0.6,
+        "attack": 0.005,
+        "release": 0.15,
+        "reverb": 0.0,
+        "lfo_rate": 18.0,
+        "killer_mode": true
+      },
+      "genre": {
+        "n": 9,
+        "name": "Punk Rock",
+        "category": "Rock / Alternative",
+        "slug": "punk-rock"
+      },
+      "senses": {
+        "sight": "DIY flyers and basements",
+        "hearing": "downstroked guitar, fast dry drums, picked bass, shouted vocal, no polish",
+        "taste": "cheap beer and adrenaline",
+        "smell": "damp basement and marker fumes",
+        "touch": "fast sharp snap, pogoing"
+      },
+      "reference_artists": [
+        "Ramones",
+        "Sex Pistols",
+        "The Clash"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 174,
+        "key": "D",
+        "scale": "major",
+        "drums": "rock",
+        "swing": 0.0,
+        "programs": [
+          18,
+          34,
+          30
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

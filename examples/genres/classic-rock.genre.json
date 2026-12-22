@@ -1,0 +1,106 @@
+{
+  "preset": {
+    "name": "Resonant Drone",
+    "panel": {
+      "Osc1 Wave": "square",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.6,
+      "Filter Cutoff": 700,
+      "Filter Resonance": 0.7,
+      "Env Attack": 1.5,
+      "Env Sustain": 1.0,
+      "Env Release": 2.5,
+      "Reverb Amount": 0.4
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.4
+      ]
+    ]
+  },
+  "profile": {
+    "character": "drone",
+    "envelope": "padded",
+    "wave": "square",
+    "era": "analog",
+    "cutoff": 700,
+    "resonance": 0.7,
+    "attack": 1.5,
+    "release": 2.5,
+    "reverb": 0.4,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Classic Rock #1",
+      "style": "classic rock, tube-amp guitar, live drums, bass amp, optional Hammond, warm, weighty, roomy drums, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 102 BPM, D mixolydian",
+      "description": "Produce a classic rock track at 102 BPM in D mixolydian. Tube-amp guitar, live drums, bass amp, optional Hammond, analog console colour. Mix: warm, weighty, roomy drums, natural dynamics. Feel: heavy, chest-hitting guitar, air moving; flavour of whiskey and smoke; atmosphere of tube heat and dust.",
+      "source_preset": "Resonant Drone",
+      "profile": {
+        "character": "drone",
+        "envelope": "padded",
+        "wave": "square",
+        "era": "analog",
+        "cutoff": 700,
+        "resonance": 0.7,
+        "attack": 1.5,
+        "release": 2.5,
+        "reverb": 0.4,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 7,
+        "name": "Classic Rock",
+        "category": "Rock / Alternative",
+        "slug": "classic-rock"
+      },
+      "senses": {
+        "sight": "leather, denim, stage amps",
+        "hearing": "tube-amp guitar, live drums, bass amp, optional Hammond, analog console colour",
+        "taste": "whiskey and smoke",
+        "smell": "tube heat and dust",
+        "touch": "heavy, chest-hitting guitar, air moving"
+      },
+      "reference_artists": [
+        "Led Zeppelin",
+        "The Who",
+        "AC/DC"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 102,
+        "key": "D",
+        "scale": "mixolydian",
+        "drums": "rock",
+        "swing": 0.15,
+        "programs": [
+          18,
+          33,
+          29
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

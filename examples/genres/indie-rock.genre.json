@@ -1,0 +1,107 @@
+{
+  "preset": {
+    "name": "Drift Pad",
+    "panel": {
+      "Osc1 Wave": "saw",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.8,
+      "Osc2 Detune": 0.12,
+      "Filter Cutoff": 2400,
+      "Env Attack": 1.2,
+      "Env Release": 2.0,
+      "Env Sustain": 0.8,
+      "Reverb Amount": 0.5,
+      "Osc Drift": 0.02
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.2
+      ]
+    ]
+  },
+  "profile": {
+    "character": "pad",
+    "envelope": "padded",
+    "wave": "saw",
+    "era": "lo-fi analog",
+    "cutoff": 2400,
+    "resonance": 0.2,
+    "attack": 1.2,
+    "release": 2.0,
+    "reverb": 0.5,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Indie Rock #1",
+      "style": "indie rock, jangle single-coil guitar, simple kit in a small room, round bass, natural vocal, intimate, close, quiet-loud dynamics, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 119 BPM, D major",
+      "description": "Produce a indie rock track at 119 BPM in D major. Jangle single-coil guitar, simple kit in a small room, round bass, natural vocal. Mix: intimate, close, quiet-loud dynamics, lo-fi texture. Feel: close and gentle, leaning in; flavour of homemade bread, honest; atmosphere of wood and dust.",
+      "source_preset": "Drift Pad",
+      "profile": {
+        "character": "pad",
+        "envelope": "padded",
+        "wave": "saw",
+        "era": "lo-fi analog",
+        "cutoff": 2400,
+        "resonance": 0.2,
+        "attack": 1.2,
+        "release": 2.0,
+        "reverb": 0.5,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 12,
+        "name": "Indie Rock",
+        "category": "Rock / Alternative",
+        "slug": "indie-rock"
+      },
+      "senses": {
+        "sight": "handmade, limited palette",
+        "hearing": "jangle single-coil guitar, simple kit in a small room, round bass, natural vocal",
+        "taste": "homemade bread, honest",
+        "smell": "wood and dust",
+        "touch": "close and gentle, leaning in"
+      },
+      "reference_artists": [
+        "The Strokes",
+        "Arcade Fire",
+        "Death Cab for Cutie"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 119,
+        "key": "D",
+        "scale": "major",
+        "drums": "rock",
+        "swing": 0.0,
+        "programs": [
+          89,
+          33,
+          27
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

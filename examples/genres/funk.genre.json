@@ -1,0 +1,97 @@
+{
+  "preset": {
+    "name": "Novelty Lead",
+    "panel": {
+      "Osc1 Wave": "sine",
+      "LFO Rate": 6.0,
+      "Mod Wheel": 0.6,
+      "Filter Cutoff": 5000,
+      "Env Attack": 0.05,
+      "Env Release": 0.4
+    },
+    "matrix": []
+  },
+  "profile": {
+    "character": "theremin",
+    "envelope": "sustained",
+    "wave": "sine",
+    "era": "analog",
+    "cutoff": 5000,
+    "resonance": 0.2,
+    "attack": 0.05,
+    "release": 0.4,
+    "reverb": 0.0,
+    "lfo_rate": 6.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Funk #1",
+      "style": "funk, slap bass, clean wah rhythm guitar, tight dry drums, bright horn stabs, dynamic, rhythmic, snap and groove, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 101 BPM, D dorian",
+      "description": "Produce a funk track at 101 BPM in D dorian. Slap bass, clean wah rhythm guitar, tight dry drums, bright horn stabs. Mix: dynamic, rhythmic, snap and groove. Feel: snap and groove, involuntary movement; flavour of citrus and spice; atmosphere of sweat and perfume.",
+      "source_preset": "Novelty Lead",
+      "profile": {
+        "character": "theremin",
+        "envelope": "sustained",
+        "wave": "sine",
+        "era": "analog",
+        "cutoff": 5000,
+        "resonance": 0.2,
+        "attack": 0.05,
+        "release": 0.4,
+        "reverb": 0.0,
+        "lfo_rate": 6.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 20,
+        "name": "Funk",
+        "category": "R&B / Hip-Hop",
+        "slug": "funk"
+      },
+      "senses": {
+        "sight": "colourful, flamboyant, retro",
+        "hearing": "slap bass, clean wah rhythm guitar, tight dry drums, bright horn stabs",
+        "taste": "citrus and spice",
+        "smell": "sweat and perfume",
+        "touch": "snap and groove, involuntary movement"
+      },
+      "reference_artists": [
+        "James Brown",
+        "Parliament-Funkadelic",
+        "Prince"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 101,
+        "key": "D",
+        "scale": "dorian",
+        "drums": "funk",
+        "swing": 0.1,
+        "programs": [
+          16,
+          36,
+          28
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

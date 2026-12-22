@@ -1,0 +1,106 @@
+{
+  "preset": {
+    "name": "Resonant Drone",
+    "panel": {
+      "Osc1 Wave": "square",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.6,
+      "Filter Cutoff": 700,
+      "Filter Resonance": 0.7,
+      "Env Attack": 1.5,
+      "Env Sustain": 1.0,
+      "Env Release": 2.5,
+      "Reverb Amount": 0.4
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.4
+      ]
+    ]
+  },
+  "profile": {
+    "character": "drone",
+    "envelope": "padded",
+    "wave": "square",
+    "era": "analog",
+    "cutoff": 700,
+    "resonance": 0.7,
+    "attack": 1.5,
+    "release": 2.5,
+    "reverb": 0.4,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Hard Rock #1",
+      "style": "hard rock, high-gain double-tracked guitars, double kick, cracking snare, distorted bass, loud, aggressive, dense guitars, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 124 BPM, D minor",
+      "description": "Produce a hard rock track at 124 BPM in D minor. High-gain double-tracked guitars, double kick, cracking snare, distorted bass. Mix: loud, aggressive, dense guitars, mid-focused bass. Feel: punch and pressure, the body tenses; flavour of chili and iron; atmosphere of sweat and amp dust.",
+      "source_preset": "Resonant Drone",
+      "profile": {
+        "character": "drone",
+        "envelope": "padded",
+        "wave": "square",
+        "era": "analog",
+        "cutoff": 700,
+        "resonance": 0.7,
+        "attack": 1.5,
+        "release": 2.5,
+        "reverb": 0.4,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 8,
+        "name": "Hard Rock",
+        "category": "Rock / Alternative",
+        "slug": "hard-rock"
+      },
+      "senses": {
+        "sight": "high contrast, aggressive",
+        "hearing": "high-gain double-tracked guitars, double kick, cracking snare, distorted bass",
+        "taste": "chili and iron",
+        "smell": "sweat and amp dust",
+        "touch": "punch and pressure, the body tenses"
+      },
+      "reference_artists": [
+        "Guns N' Roses",
+        "Van Halen",
+        "Motley Crue"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 124,
+        "key": "D",
+        "scale": "minor",
+        "drums": "rock",
+        "swing": 0.0,
+        "programs": [
+          18,
+          34,
+          30
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

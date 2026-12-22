@@ -1,0 +1,107 @@
+{
+  "preset": {
+    "name": "Drift Pad",
+    "panel": {
+      "Osc1 Wave": "saw",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.8,
+      "Osc2 Detune": 0.12,
+      "Filter Cutoff": 2400,
+      "Env Attack": 1.2,
+      "Env Release": 2.0,
+      "Env Sustain": 0.8,
+      "Reverb Amount": 0.5,
+      "Osc Drift": 0.02
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.2
+      ]
+    ]
+  },
+  "profile": {
+    "character": "pad",
+    "envelope": "padded",
+    "wave": "saw",
+    "era": "lo-fi analog",
+    "cutoff": 2400,
+    "resonance": 0.2,
+    "attack": 1.2,
+    "release": 2.0,
+    "reverb": 0.5,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Reggae #1",
+      "style": "reggae, dominant melodic bass, one-drop drums, off-beat skank guitar, spring dub reverb, warm, bass-heavy, deep, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 79 BPM, D minor",
+      "description": "Produce a reggae track at 79 BPM in D minor. Dominant melodic bass, one-drop drums, off-beat skank guitar, spring dub reverb. Mix: warm, bass-heavy, deep, swaying. Feel: deep and swaying; flavour of rum and fruit; atmosphere of tropical flowers and smoke.",
+      "source_preset": "Drift Pad",
+      "profile": {
+        "character": "pad",
+        "envelope": "padded",
+        "wave": "saw",
+        "era": "lo-fi analog",
+        "cutoff": 2400,
+        "resonance": 0.2,
+        "attack": 1.2,
+        "release": 2.0,
+        "reverb": 0.5,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 52,
+        "name": "Reggae",
+        "category": "Jazz / Classical / Other",
+        "slug": "reggae"
+      },
+      "senses": {
+        "sight": "warm natural green and gold",
+        "hearing": "dominant melodic bass, one-drop drums, off-beat skank guitar, spring dub reverb",
+        "taste": "rum and fruit",
+        "smell": "tropical flowers and smoke",
+        "touch": "deep and swaying"
+      },
+      "reference_artists": [
+        "Bob Marley",
+        "Peter Tosh",
+        "Burning Spear"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 79,
+        "key": "D",
+        "scale": "minor",
+        "drums": "onedrop",
+        "swing": 0.0,
+        "programs": [
+          16,
+          33,
+          27
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

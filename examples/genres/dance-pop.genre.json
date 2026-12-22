@@ -1,0 +1,97 @@
+{
+  "preset": {
+    "name": "Novelty Lead",
+    "panel": {
+      "Osc1 Wave": "sine",
+      "LFO Rate": 6.0,
+      "Mod Wheel": 0.6,
+      "Filter Cutoff": 5000,
+      "Env Attack": 0.05,
+      "Env Release": 0.4
+    },
+    "matrix": []
+  },
+  "profile": {
+    "character": "theremin",
+    "envelope": "sustained",
+    "wave": "sine",
+    "era": "analog",
+    "cutoff": 5000,
+    "resonance": 0.2,
+    "attack": 0.05,
+    "release": 0.4,
+    "reverb": 0.0,
+    "lfo_rate": 6.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Dance-Pop #1",
+      "style": "dance pop, bright saw lead, punchy kick, off-beat open hat, layered claps, kick/bass sidechain, high-pass everything else, vocal upfront, 1980s, glowing, warm, soft, glassy, wide stereo, dry and close, 123 BPM, D minor",
+      "description": "Produce a dance-pop track at 123 BPM in D minor. Bright saw lead, punchy kick, off-beat open hat, layered claps, vocal stacks. Mix: kick/bass sidechain, high-pass everything else, vocal upfront, loud master. Feel: chest-lifting kick, pumping sidechain; flavour of sugary, carbonated, euphoric; atmosphere of hairspray and stage smoke.",
+      "source_preset": "Novelty Lead",
+      "profile": {
+        "character": "theremin",
+        "envelope": "sustained",
+        "wave": "sine",
+        "era": "analog",
+        "cutoff": 5000,
+        "resonance": 0.2,
+        "attack": 0.05,
+        "release": 0.4,
+        "reverb": 0.0,
+        "lfo_rate": 6.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 2,
+        "name": "Dance-Pop",
+        "category": "Pop",
+        "slug": "dance-pop"
+      },
+      "senses": {
+        "sight": "glossy maximalist confetti",
+        "hearing": "bright saw lead, punchy kick, off-beat open hat, layered claps, vocal stacks",
+        "taste": "sugary, carbonated, euphoric",
+        "smell": "hairspray and stage smoke",
+        "touch": "chest-lifting kick, pumping sidechain"
+      },
+      "reference_artists": [
+        "Madonna",
+        "Lady Gaga",
+        "Dua Lipa"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 123,
+        "key": "D",
+        "scale": "minor",
+        "drums": "fourfloor",
+        "swing": 0.0,
+        "programs": [
+          90,
+          39,
+          81
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

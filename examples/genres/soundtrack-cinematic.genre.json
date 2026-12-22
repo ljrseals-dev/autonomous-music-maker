@@ -1,0 +1,106 @@
+{
+  "preset": {
+    "name": "Resonant Drone",
+    "panel": {
+      "Osc1 Wave": "square",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.6,
+      "Filter Cutoff": 700,
+      "Filter Resonance": 0.7,
+      "Env Attack": 1.5,
+      "Env Sustain": 1.0,
+      "Env Release": 2.5,
+      "Reverb Amount": 0.4
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.4
+      ]
+    ]
+  },
+  "profile": {
+    "character": "drone",
+    "envelope": "padded",
+    "wave": "square",
+    "era": "analog",
+    "cutoff": 700,
+    "resonance": 0.7,
+    "attack": 1.5,
+    "release": 2.5,
+    "reverb": 0.4,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Soundtrack Cinematic #1",
+      "style": "soundtrack, cinematic, soaring strings, proclaiming brass, hitting percussion, hybrid synth, dynamic, wide, deep, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 100 BPM, D minor",
+      "description": "Produce a soundtrack / cinematic track at 100 BPM in D minor. Soaring strings, proclaiming brass, hitting percussion, hybrid synth, narrative dynamic arrangement. Mix: dynamic, wide, deep, sweeping contrast. Feel: sweep and impact, feeling the story; flavour of salt and honey, sweeping; atmosphere of popcorn and rain, a theatre.",
+      "source_preset": "Resonant Drone",
+      "profile": {
+        "character": "drone",
+        "envelope": "padded",
+        "wave": "square",
+        "era": "analog",
+        "cutoff": 700,
+        "resonance": 0.7,
+        "attack": 1.5,
+        "release": 2.5,
+        "reverb": 0.4,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 56,
+        "name": "Soundtrack / Cinematic",
+        "category": "Jazz / Classical / Other",
+        "slug": "soundtrack-cinematic"
+      },
+      "senses": {
+        "sight": "vast emotional visual story",
+        "hearing": "soaring strings, proclaiming brass, hitting percussion, hybrid synth, narrative dynamic arrangement",
+        "taste": "salt and honey, sweeping",
+        "smell": "popcorn and rain, a theatre",
+        "touch": "sweep and impact, feeling the story"
+      },
+      "reference_artists": [
+        "Hans Zimmer",
+        "Ennio Morricone",
+        "Ludwig Goransson"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 100,
+        "key": "D",
+        "scale": "minor",
+        "drums": "none",
+        "swing": 0.0,
+        "programs": [
+          48,
+          43,
+          60
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

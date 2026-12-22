@@ -1,0 +1,100 @@
+{
+  "preset": {
+    "name": "Noise Perc",
+    "panel": {
+      "Osc1 Level": 0.0,
+      "Noise Level": 0.9,
+      "Filter Cutoff": 3000,
+      "Filter Mode": "bp",
+      "Filter Resonance": 0.5,
+      "Env Attack": 0.002,
+      "Env Decay": 0.1,
+      "Env Sustain": 0.0,
+      "Env Release": 0.1
+    },
+    "matrix": []
+  },
+  "profile": {
+    "character": "perc",
+    "envelope": "percussive",
+    "wave": "noise",
+    "era": "analog",
+    "cutoff": 3000,
+    "resonance": 0.5,
+    "attack": 0.002,
+    "release": 0.1,
+    "reverb": 0.0,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Boom Bap #1",
+      "style": "boom bap, sampled chopped drums, vinyl noise, filtered sample loop, upright or sub bass, warm, mid-focused, punchy, 1980s, tight, aggressive, hissing, airy, lo-fi grit, dry and close, 92 BPM, D minor",
+      "description": "Produce a boom bap track at 92 BPM in D minor. Sampled chopped drums, vinyl noise, filtered sample loop, upright or sub bass. Mix: warm, mid-focused, punchy, vinyl layer. Feel: punch and grit, the head bobs; flavour of old whiskey and dust; atmosphere of vinyl and basement.",
+      "source_preset": "Noise Perc",
+      "profile": {
+        "character": "perc",
+        "envelope": "percussive",
+        "wave": "noise",
+        "era": "analog",
+        "cutoff": 3000,
+        "resonance": 0.5,
+        "attack": 0.002,
+        "release": 0.1,
+        "reverb": 0.0,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 18,
+        "name": "Boom Bap",
+        "category": "R&B / Hip-Hop",
+        "slug": "boom-bap"
+      },
+      "senses": {
+        "sight": "dusty, grainy, old-school",
+        "hearing": "sampled chopped drums, vinyl noise, filtered sample loop, upright or sub bass",
+        "taste": "old whiskey and dust",
+        "smell": "vinyl and basement",
+        "touch": "punch and grit, the head bobs"
+      },
+      "reference_artists": [
+        "A Tribe Called Quest",
+        "Wu-Tang Clan",
+        "DJ Premier"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 92,
+        "key": "D",
+        "scale": "minor",
+        "drums": "boombap",
+        "swing": 0.35,
+        "programs": [
+          89,
+          32,
+          4
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

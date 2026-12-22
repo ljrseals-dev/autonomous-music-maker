@@ -1,0 +1,105 @@
+{
+  "preset": {
+    "name": "Glitch",
+    "panel": {
+      "Osc1 Wave": "square",
+      "LFO Wave": "S&H",
+      "LFO Rate": 18.0,
+      "Filter Cutoff": 1500,
+      "Filter Resonance": 0.6,
+      "Env Attack": 0.005,
+      "Env Release": 0.15,
+      "Killer Mode": 1.0
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.9
+      ]
+    ]
+  },
+  "profile": {
+    "character": "glitch",
+    "envelope": "stabbing",
+    "wave": "square",
+    "era": "lo-fi analog",
+    "cutoff": 1500,
+    "resonance": 0.6,
+    "attack": 0.005,
+    "release": 0.15,
+    "reverb": 0.0,
+    "lfo_rate": 18.0,
+    "killer_mode": true
+  },
+  "prompts": [
+    {
+      "title": "Electropop #1",
+      "style": "electropop, FM bells, square-wave bass, dry drum machine, vocoder texture, bright crisp highs, controlled low end, metallic sheen, 1970s, driving, bold, reedy, chiptune-like, dry and close, analog warmth, raw analog imperfection, 108 BPM, D minor",
+      "description": "Produce a electropop track at 108 BPM in D minor. FM bells, square-wave bass, dry drum machine, vocoder texture. Mix: bright crisp highs, controlled low end, metallic sheen. Feel: static-prickly highs, mechanical movement; flavour of artificial fruit, knowingly synthetic; atmosphere of cold metal and electricity.",
+      "source_preset": "Glitch",
+      "profile": {
+        "character": "glitch",
+        "envelope": "stabbing",
+        "wave": "square",
+        "era": "lo-fi analog",
+        "cutoff": 1500,
+        "resonance": 0.6,
+        "attack": 0.005,
+        "release": 0.15,
+        "reverb": 0.0,
+        "lfo_rate": 18.0,
+        "killer_mode": true
+      },
+      "genre": {
+        "n": 3,
+        "name": "Electropop",
+        "category": "Pop",
+        "slug": "electropop"
+      },
+      "senses": {
+        "sight": "neon chrome, cold and shiny",
+        "hearing": "FM bells, square-wave bass, dry drum machine, vocoder texture",
+        "taste": "artificial fruit, knowingly synthetic",
+        "smell": "cold metal and electricity",
+        "touch": "static-prickly highs, mechanical movement"
+      },
+      "reference_artists": [
+        "Kraftwerk",
+        "Goldfrapp",
+        "Robyn"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 108,
+        "key": "D",
+        "scale": "minor",
+        "drums": "four",
+        "swing": 0.0,
+        "programs": [
+          88,
+          38,
+          98
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

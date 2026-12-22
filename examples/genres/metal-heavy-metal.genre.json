@@ -1,0 +1,105 @@
+{
+  "preset": {
+    "name": "Glitch",
+    "panel": {
+      "Osc1 Wave": "square",
+      "LFO Wave": "S&H",
+      "LFO Rate": 18.0,
+      "Filter Cutoff": 1500,
+      "Filter Resonance": 0.6,
+      "Env Attack": 0.005,
+      "Env Release": 0.15,
+      "Killer Mode": 1.0
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.9
+      ]
+    ]
+  },
+  "profile": {
+    "character": "glitch",
+    "envelope": "stabbing",
+    "wave": "square",
+    "era": "lo-fi analog",
+    "cutoff": 1500,
+    "resonance": 0.6,
+    "attack": 0.005,
+    "release": 0.15,
+    "reverb": 0.0,
+    "lfo_rate": 18.0,
+    "killer_mode": true
+  },
+  "prompts": [
+    {
+      "title": "Metal Heavy Metal #1",
+      "style": "metal, heavy metal, high-gain scooped guitars, double kick, triggered snare, distorted mid bass, loud, dense, crushing, 1970s, driving, bold, reedy, chiptune-like, dry and close, analog warmth, raw analog imperfection, 199 BPM, D minor",
+      "description": "Produce a metal / heavy metal track at 199 BPM in D minor. High-gain scooped guitars, double kick, triggered snare, distorted mid bass. Mix: loud, dense, crushing, wall of guitar. Feel: crushing and fast, headbanging; flavour of blood and iron; atmosphere of sulfur and hot metal.",
+      "source_preset": "Glitch",
+      "profile": {
+        "character": "glitch",
+        "envelope": "stabbing",
+        "wave": "square",
+        "era": "lo-fi analog",
+        "cutoff": 1500,
+        "resonance": 0.6,
+        "attack": 0.005,
+        "release": 0.15,
+        "reverb": 0.0,
+        "lfo_rate": 18.0,
+        "killer_mode": true
+      },
+      "genre": {
+        "n": 14,
+        "name": "Metal / Heavy Metal",
+        "category": "Rock / Alternative",
+        "slug": "metal-heavy-metal"
+      },
+      "senses": {
+        "sight": "dark leather and spikes",
+        "hearing": "high-gain scooped guitars, double kick, triggered snare, distorted mid bass",
+        "taste": "blood and iron",
+        "smell": "sulfur and hot metal",
+        "touch": "crushing and fast, headbanging"
+      },
+      "reference_artists": [
+        "Metallica",
+        "Slayer",
+        "Iron Maiden"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 199,
+        "key": "D",
+        "scale": "minor",
+        "drums": "metal",
+        "swing": 0.0,
+        "programs": [
+          48,
+          34,
+          30
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

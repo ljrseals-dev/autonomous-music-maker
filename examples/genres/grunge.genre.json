@@ -1,0 +1,106 @@
+{
+  "preset": {
+    "name": "Resonant Drone",
+    "panel": {
+      "Osc1 Wave": "square",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.6,
+      "Filter Cutoff": 700,
+      "Filter Resonance": 0.7,
+      "Env Attack": 1.5,
+      "Env Sustain": 1.0,
+      "Env Release": 2.5,
+      "Reverb Amount": 0.4
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.4
+      ]
+    ]
+  },
+  "profile": {
+    "character": "drone",
+    "envelope": "padded",
+    "wave": "square",
+    "era": "analog",
+    "cutoff": 700,
+    "resonance": 0.7,
+    "attack": 1.5,
+    "release": 2.5,
+    "reverb": 0.4,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Grunge #1",
+      "style": "grunge, detuned fuzz guitar, loose room-heavy drums, fuzz bass, quiet verse loud chorus, dynamic, roomy, dry doubled vocal, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 117 BPM, D minor",
+      "description": "Produce a grunge track at 117 BPM in D minor. Detuned fuzz guitar, loose room-heavy drums, fuzz bass, quiet verse loud chorus. Mix: dynamic, roomy, dry doubled vocal, uneven human feel. Feel: loose and heavy, damaged guitar; flavour of mold and honey, beautiful mess; atmosphere of rain and old carpet.",
+      "source_preset": "Resonant Drone",
+      "profile": {
+        "character": "drone",
+        "envelope": "padded",
+        "wave": "square",
+        "era": "analog",
+        "cutoff": 700,
+        "resonance": 0.7,
+        "attack": 1.5,
+        "release": 2.5,
+        "reverb": 0.4,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 10,
+        "name": "Grunge",
+        "category": "Rock / Alternative",
+        "slug": "grunge"
+      },
+      "senses": {
+        "sight": "flannel, dirt, decay",
+        "hearing": "detuned fuzz guitar, loose room-heavy drums, fuzz bass, quiet verse loud chorus",
+        "taste": "mold and honey, beautiful mess",
+        "smell": "rain and old carpet",
+        "touch": "loose and heavy, damaged guitar"
+      },
+      "reference_artists": [
+        "Nirvana",
+        "Pearl Jam",
+        "Soundgarden"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 117,
+        "key": "D",
+        "scale": "minor",
+        "drums": "rock",
+        "swing": 0.1,
+        "programs": [
+          91,
+          34,
+          30
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

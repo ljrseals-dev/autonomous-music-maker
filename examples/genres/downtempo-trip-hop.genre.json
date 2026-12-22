@@ -1,0 +1,106 @@
+{
+  "preset": {
+    "name": "Resonant Drone",
+    "panel": {
+      "Osc1 Wave": "square",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.6,
+      "Filter Cutoff": 700,
+      "Filter Resonance": 0.7,
+      "Env Attack": 1.5,
+      "Env Sustain": 1.0,
+      "Env Release": 2.5,
+      "Reverb Amount": 0.4
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.4
+      ]
+    ]
+  },
+  "profile": {
+    "character": "drone",
+    "envelope": "padded",
+    "wave": "square",
+    "era": "analog",
+    "cutoff": 700,
+    "resonance": 0.7,
+    "attack": 1.5,
+    "release": 2.5,
+    "reverb": 0.4,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Downtempo Trip-Hop #1",
+      "style": "downtempo / trip-hop, limping broken lo-fi beat, brooding sub bass, dusty filtered sample, ethereal reverb vocal, warm, dynamic, dark, classic synth, hazy, floating, nasal, hollow, analog warmth, glued, cavernous reverb, 84 BPM, D minor",
+      "description": "Produce a downtempo / trip-hop track at 84 BPM in D minor. Limping broken lo-fi beat, brooding sub bass, dusty filtered sample, ethereal reverb vocal. Mix: warm, dynamic, dark, slow nod. Feel: slow and heavy, a slow nod; flavour of dark coffee and smoke; atmosphere of rain and old film.",
+      "source_preset": "Resonant Drone",
+      "profile": {
+        "character": "drone",
+        "envelope": "padded",
+        "wave": "square",
+        "era": "analog",
+        "cutoff": 700,
+        "resonance": 0.7,
+        "attack": 1.5,
+        "release": 2.5,
+        "reverb": 0.4,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 42,
+        "name": "Downtempo / Trip-Hop",
+        "category": "Dance / Electronic",
+        "slug": "downtempo-trip-hop"
+      },
+      "senses": {
+        "sight": "moody cinematic shadow",
+        "hearing": "limping broken lo-fi beat, brooding sub bass, dusty filtered sample, ethereal reverb vocal",
+        "taste": "dark coffee and smoke",
+        "smell": "rain and old film",
+        "touch": "slow and heavy, a slow nod"
+      },
+      "reference_artists": [
+        "Portishead",
+        "Massive Attack",
+        "Tricky"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 84,
+        "key": "D",
+        "scale": "minor",
+        "drums": "boombap",
+        "swing": 0.25,
+        "programs": [
+          91,
+          38,
+          4
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

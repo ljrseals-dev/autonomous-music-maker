@@ -1,0 +1,107 @@
+{
+  "preset": {
+    "name": "Drift Pad",
+    "panel": {
+      "Osc1 Wave": "saw",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.8,
+      "Osc2 Detune": 0.12,
+      "Filter Cutoff": 2400,
+      "Env Attack": 1.2,
+      "Env Release": 2.0,
+      "Env Sustain": 0.8,
+      "Reverb Amount": 0.5,
+      "Osc Drift": 0.02
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.2
+      ]
+    ]
+  },
+  "profile": {
+    "character": "pad",
+    "envelope": "padded",
+    "wave": "saw",
+    "era": "lo-fi analog",
+    "cutoff": 2400,
+    "resonance": 0.2,
+    "attack": 1.2,
+    "release": 2.0,
+    "reverb": 0.5,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Gospel #1",
+      "style": "gospel, layered choir, full Leslie organ, bright rhythmic piano, driving live drums, dynamic, wide, large room reverb, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 113 BPM, D major",
+      "description": "Produce a gospel track at 113 BPM in D major. Layered choir, full Leslie organ, bright rhythmic piano, driving live drums, call-and-response. Mix: dynamic, wide, large room reverb, choir surrounds. Feel: lifted and full, hands raised; flavour of bread and wine, praise; atmosphere of incense and Sunday clothes.",
+      "source_preset": "Drift Pad",
+      "profile": {
+        "character": "pad",
+        "envelope": "padded",
+        "wave": "saw",
+        "era": "lo-fi analog",
+        "cutoff": 2400,
+        "resonance": 0.2,
+        "attack": 1.2,
+        "release": 2.0,
+        "reverb": 0.5,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 22,
+        "name": "Gospel",
+        "category": "R&B / Hip-Hop",
+        "slug": "gospel"
+      },
+      "senses": {
+        "sight": "bright communal joy",
+        "hearing": "layered choir, full Leslie organ, bright rhythmic piano, driving live drums, call-and-response",
+        "taste": "bread and wine, praise",
+        "smell": "incense and Sunday clothes",
+        "touch": "lifted and full, hands raised"
+      },
+      "reference_artists": [
+        "Mahalia Jackson",
+        "Kirk Franklin",
+        "Fred Hammond"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 113,
+        "key": "D",
+        "scale": "major",
+        "drums": "rock",
+        "swing": 0.3,
+        "programs": [
+          52,
+          33,
+          16
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}

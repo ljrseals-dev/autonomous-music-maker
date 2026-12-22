@@ -1,0 +1,107 @@
+{
+  "preset": {
+    "name": "Drift Pad",
+    "panel": {
+      "Osc1 Wave": "saw",
+      "Osc2 Wave": "saw",
+      "Osc2 Level": 0.8,
+      "Osc2 Detune": 0.12,
+      "Filter Cutoff": 2400,
+      "Env Attack": 1.2,
+      "Env Release": 2.0,
+      "Env Sustain": 0.8,
+      "Reverb Amount": 0.5,
+      "Osc Drift": 0.02
+    },
+    "matrix": [
+      [
+        "LFO",
+        "FILTER_FREQ",
+        0.2
+      ]
+    ]
+  },
+  "profile": {
+    "character": "pad",
+    "envelope": "padded",
+    "wave": "saw",
+    "era": "lo-fi analog",
+    "cutoff": 2400,
+    "resonance": 0.2,
+    "attack": 1.2,
+    "release": 2.0,
+    "reverb": 0.5,
+    "lfo_rate": 5.0,
+    "killer_mode": false
+  },
+  "prompts": [
+    {
+      "title": "Contemporary Country #1",
+      "style": "contemporary country, bright strummed acoustic, crying pedal steel with reverb, tight live drums, warm upfront vocal, clear, warm, vocal upfront, vintage hardware, hazy, expansive, buzzing, rich, dry and close, glued, cavernous reverb, 101 BPM, D major",
+      "description": "Produce a contemporary country track at 101 BPM in D major. Bright strummed acoustic, crying pedal steel with reverb, tight live drums, warm upfront vocal. Mix: clear, warm, vocal upfront, dynamic master. Feel: warm and steady, the body taps; flavour of sweet tea and barbecue; atmosphere of leather and hay.",
+      "source_preset": "Drift Pad",
+      "profile": {
+        "character": "pad",
+        "envelope": "padded",
+        "wave": "saw",
+        "era": "lo-fi analog",
+        "cutoff": 2400,
+        "resonance": 0.2,
+        "attack": 1.2,
+        "release": 2.0,
+        "reverb": 0.5,
+        "lfo_rate": 5.0,
+        "killer_mode": false
+      },
+      "genre": {
+        "n": 23,
+        "name": "Contemporary Country",
+        "category": "Country",
+        "slug": "contemporary-country"
+      },
+      "senses": {
+        "sight": "clean modern Nashville",
+        "hearing": "bright strummed acoustic, crying pedal steel with reverb, tight live drums, warm upfront vocal",
+        "taste": "sweet tea and barbecue",
+        "smell": "leather and hay",
+        "touch": "warm and steady, the body taps"
+      },
+      "reference_artists": [
+        "Keith Urban",
+        "Carrie Underwood",
+        "Miranda Lambert"
+      ],
+      "song": {
+        "seed": 1,
+        "bpm": 101,
+        "key": "D",
+        "scale": "major",
+        "drums": "rock",
+        "swing": 0.0,
+        "programs": [
+          89,
+          33,
+          25
+        ],
+        "form": [
+          {
+            "section": "intro",
+            "bars": 2
+          },
+          {
+            "section": "verse",
+            "bars": 4
+          },
+          {
+            "section": "chorus",
+            "bars": 4
+          },
+          {
+            "section": "outro",
+            "bars": 2
+          }
+        ]
+      }
+    }
+  ]
+}
