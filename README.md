@@ -85,6 +85,18 @@ in `genres.py` rather than stored verbatim. The "five senses" there are the
 classical ones as the book defines them; they are not the 5-Senses LLM
 framework in `ljrseals-dev/5-Senses`.
 
+## Jowiphon and visualization
+
+`jowiphon.py` is a stand-in built from the AURA-V spec (white floor + 1/f flicker
+below 100 Hz, then BS.1770 gain to -24 LUFS with a -70 LUFS gate and -0.5 dBFS
+ceiling). It is not the author's own Jowiphon code; swap that in. `visualize.py`
+draws a four-panel dashboard (notes, spectrogram, loudness, average spectrum):
+
+```
+python3 jowiphon.py dry.wav wet.wav
+python3 visualize.py dry.wav wet.wav out.png -- --genre 42 -s 7 --form short
+```
+
 ## How automusic.py composes
 
 Harmony is a Markov walk with a cadence chooser at phrase ends (verse leans V,
